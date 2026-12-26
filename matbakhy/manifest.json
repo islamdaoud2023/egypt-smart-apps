@@ -1,0 +1,10 @@
+{
+  "name": "مطبخي — الطبخ السهل للمبتدئين",
+  "short_name": "مطبخي",
+  "start_url": "./?apk=1",
+  "display": "standalone",
+  "background_color": "#FBF8F3",
+  "theme_color": "#B84721",
+  "lang": "ar",
+  "dir": "rtl"
+}
