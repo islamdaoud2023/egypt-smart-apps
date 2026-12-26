@@ -1,0 +1,22 @@
+{
+ "configVersion": 13,
+ "appName": "ناكل ايه بكرا",
+ "features": {
+  "favorites": true,
+  "readAloud": true,
+  "timers": true,
+  "almost": true,
+  "keepAwake": true,
+  "mealFilter": true,
+  "surprise": true,
+  "photos": true
+ },
+ "notice": {
+  "show": false,
+  "text": ""
+ },
+ "dataFile": "data/recipes.json",
+ "imgDir": "img/",
+ "logo": "img/nakol-eh-bokra_logo.webp",
+ "imgExt": ".webp"
+}

@@ -1,0 +1,47 @@
+{
+ "app_name": "عايز اسافر",
+ "config_version": 16,
+ "logo": "img/ayez-asafer_logo.webp",
+ "notice": {
+  "show": false,
+  "text": ""
+ },
+ "features": {
+  "search": true,
+  "filters": true,
+  "checklist": true,
+  "tickets": true,
+  "share": true,
+  "big_text": true,
+  "resume_trip": true
+ },
+ "departures": [
+  {
+   "code": "CAI",
+   "name": "القاهرة"
+  },
+  {
+   "code": "HBE",
+   "name": "إسكندرية"
+  },
+  {
+   "code": "SPX",
+   "name": "سفنكس (غرب القاهرة)"
+  },
+  {
+   "code": "HRG",
+   "name": "الغردقة"
+  },
+  {
+   "code": "SSH",
+   "name": "شرم الشيخ"
+  }
+ ],
+ "images_base": "img/",
+ "theme": {
+  "navy": "#0F2233",
+  "teal": "#1F6F78",
+  "sand": "#E9DCC6",
+  "gold": "#B8935A"
+ }
+}

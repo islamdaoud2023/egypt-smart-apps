@@ -1,24 +1,34 @@
-# منصة تطبيقاتي المصرية السحابية (Egypt Smart Apps)
+# البس ايه · عايز اسافر · ناكل ايه بكرا
 
-ثلاثة تطبيقات أندرويد وويب مصممة بلغة مصرية بسيطة وواضحة بدون تعقيد، وتعمل بتحديث سحابي كامل عبر GitHub Pages بدون الحاجة لإعادة تثبيت ملف APK عند تعديل المميزات أو المحتوى.
+ثلاثة تطبيقات مصرية بسيطة وسريعة، بالعامية المصرية الودودة ومن غير تعقيد ولا تسجيل دخول، ومبنية بالكامل بحيث تتحدّث من السحابة من غير ما المستخدم يعيد تثبيت التطبيق.
 
-## التطبيقات المباشرة
+## الروابط المباشرة
 
-- **المنصة الرئيسية وتحميل APK:** https://islamdaoud2023.github.io/egypt-smart-apps/
-- **دولابي (تنسيق الملابس بالصور):** https://islamdaoud2023.github.io/egypt-smart-apps/dolabi/
-- **سفرتي (دليل السفر من مصر):** https://islamdaoud2023.github.io/egypt-smart-apps/safarty/
-- **مطبخي (الطبخ السهل للمبتدئين):** https://islamdaoud2023.github.io/egypt-smart-apps/matbakhy/
-- **لوحة التحكم السحابية الموحدة:** https://islamdaoud2023.github.io/egypt-smart-apps/admin/
+| التطبيق | الوصف | رابط الويب | تحميل الأندرويد (APK) |
+| --- | --- | --- | --- |
+| **البس ايه** | صوّر هدومك مرة واحدة، وكل يوم يقترحلك أنسب طقم حسب المكان والجو مع الإكسسوارات | [افتح البس ايه](https://islamdaoud2023.github.io/egypt-smart-apps/albes-eh/) | [`albes-eh.apk`](https://islamdaoud2023.github.io/egypt-smart-apps/downloads/albes-eh.apk) |
+| **عايز اسافر** | دليل سفر للمصريين: ١٦ دولة، خطوات الفيزا الرسمية، أسعار الطيران والفنادق، و١١ ورقة من مصر | [افتح عايز اسافر](https://islamdaoud2023.github.io/egypt-smart-apps/ayez-asafer/) | [`ayez-asafer.apk`](https://islamdaoud2023.github.io/egypt-smart-apps/downloads/ayez-asafer.apk) |
+| **ناكل ايه بكرا** | علّم على اللي عندك في المطبخ (٤١ مكون)، واطبخ من ٩٣ أكلة بيتي خطوة بخطوة بمؤقّت جوه الشاشة | [افتح ناكل ايه بكرا](https://islamdaoud2023.github.io/egypt-smart-apps/nakol-eh-bokra/) | [`nakol-eh-bokra.apk`](https://islamdaoud2023.github.io/egypt-smart-apps/downloads/nakol-eh-bokra.apk) |
 
-## تطبيقات الأندرويد المباشرة (APK)
+- **الصفحة الرئيسية (Hub):** [islamdaoud2023.github.io/egypt-smart-apps](https://islamdaoud2023.github.io/egypt-smart-apps/)
+- **لوحة الإدارة السحابية:** [islamdaoud2023.github.io/egypt-smart-apps/admin](https://islamdaoud2023.github.io/egypt-smart-apps/admin/)
 
-- [`downloads/dolabi.apk`](./downloads/dolabi.apk) — `eg.cloudapps.dolabi`
-- [`downloads/safarty.apk`](./downloads/safarty.apk) — `eg.cloudapps.safarty`
-- [`downloads/matbakhy.apk`](./downloads/matbakhy.apk) — `eg.cloudapps.matbakhy`
+## التحديث السحابي بدون إعادة تثبيت
 
-## كيف تعمل التحديثات السحابية بدون APK جديد؟
+كل تطبيق ليه:
+- `index.html` ثابت (المشغّل): يقرأ `versions.json` من السحابة ويوجه للمجلد النشط (`v1/`, `v2/`...) بحيث تقدر تنزل نسخة جديدة أو ترجع لنسخة قديمة فورًا من غير حذف القديم.
+- `data/app-settings.json`: مفاتيح تشغيل وإيقاف لكل ميزة + رسائل التنبيه، وتقدر تعدّلها من لوحة `/admin/` مباشرة.
+- ملفات المحتوى داخل `data/`: `countries.json` و`egypt-papers.json` و`recipes.json` و`ingredients.json` و`sample-wardrobes.json` وغيرها.
+- Service Worker (`sw.js`) يخلي التطبيقات تفتح أوفلاين بعد أول زيارة، ويحدّث البيانات تلقائي أول ما النت يرجع.
 
-1. افتح **لوحة التحكم السحابية** (`/admin/`).
-2. شغّل أو أوقف المميزات، أضف أقسامًا ديناميكية جديدة، عدّل دول السفر والأسعار، أو أضف وصفات جديدة.
-3. احفظ لمعاينة فورية على جهازك، أو انشر التعديلات عبر `data/cloud-store.json` لتظهر تلقائيًا على كل هواتف الأندرويد خلال ثوانٍ.
-4. لأي تغيير برمجي أكبر في التصميم أو الوظائف، يكفي تحديث الملفات على فرع `gh-pages` ليصل فورًا لكل المستخدمين عند فتح التطبيق.
+## إعادة بناء تطبيقات الأندرويد (APK)
+
+```bash
+bash android-source/build_apks.sh
+```
+
+الأيقونات المستخدمة مأخوذة من الشعارات المعتمدة لكل تطبيق (`icons/icon-512.png` و`icons/logo-full.png`).
+
+## النسخة الأولى القديمة
+
+المجلدات `dolabi/` و`safarty/` و`matbakhy/` و`assets/` و`data/` محفوظة كما هي للرجوع إليها في أي وقت.

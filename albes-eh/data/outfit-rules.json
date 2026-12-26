@@ -1,0 +1,168 @@
+{
+ "note": "The matching rules of the current version, as numbers. The brief explains them in words. Scores run from 0 to 1. Hue, saturation and lightness are HSL values.",
+ "colour_pair_score": {
+  "both_calm_same_colour": 0.7,
+  "both_calm_different": 0.8,
+  "both_calm_lightness_bonus": "lightness difference (up to 0.5) x 0.3",
+  "one_calm_one_coloured": 0.88,
+  "both_coloured_by_hue_difference": {
+   "under 30 degrees": "0.78 if lightness differs by more than 0.15, else 0.62",
+   "30 to 60": 0.6,
+   "60 to 150": 0.42,
+   "150 or more": "0.74 if one is muted (saturation under 0.45), else 0.52"
+  },
+  "bonus_pair": 0.08
+ },
+ "outfit_score": {
+  "top_with_bottom_weight": 3,
+  "dress_base_score": 0.86,
+  "shoes_weight": 1,
+  "headscarf_weight": 1,
+  "jacket_weight": 1
+ },
+ "bright_piece": "not calm, saturation over 0.55, lightness between 0.25 and 0.82",
+ "more_than_one_bright_piece": "-0.10 for each extra one",
+ "places": {
+  "شغل": {
+   "each_bright_piece": -0.06,
+   "jeans": -0.12,
+   "all_calm": 0.04
+  },
+  "خروجة": {
+   "exactly_one_bright_piece": 0.07,
+   "jeans": 0.06,
+   "all_calm_without_jeans": -0.04,
+   "dress": -0.02
+  },
+  "مناسبة": {
+   "dress": 0.12,
+   "dark_main_piece": 0.06,
+   "jeans": -0.22,
+   "more_than_one_bright_piece": -0.05,
+   "all_calm_without_dress_or_dark": -0.05
+  },
+  "البيت": {
+   "shoes": "none",
+   "headscarf": "none",
+   "accessories": "none",
+   "jeans": -0.04,
+   "very_dark_dress": -0.03
+  }
+ },
+ "weather": {
+  "hot_from_celsius": 28,
+  "cold_up_to_celsius": 20,
+  "jacket_when": [
+   "cold, in every place",
+   "mild, for work",
+   "mild, for men's events"
+  ],
+  "cold_without_available_jacket_used": -0.05,
+  "season_when_no_temperature": {
+   "برد": [
+    12,
+    1,
+    2
+   ],
+   "معتدل": [
+    3,
+    4,
+    11
+   ],
+   "حر": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  }
+ },
+ "worn_in_last_3_days": -0.18,
+ "own_photographed_pieces": 0.02,
+ "shoes": {
+  "calm_shoes": 0.05,
+  "men_light_shoes_for_work_or_event": -0.2,
+  "light_shoes_for_outing": 0.05,
+  "dark_shoes_for_event": 0.05
+ },
+ "verdicts": [
+  {
+   "from": 0.85,
+   "text": "لايقين جدًا"
+  },
+  {
+   "from": 0.74,
+   "text": "لايقين"
+  },
+  {
+   "from": 0.62,
+   "text": "ينفع"
+  },
+  {
+   "from": 0,
+   "text": "مش أحسن اختيار"
+  }
+ ],
+ "accessories": {
+  "maximum": 3,
+  "order_by_place": {
+   "شغل": [
+    "watch",
+    "bag",
+    "belt",
+    "glasses (hot only)",
+    "necklace (women)"
+   ],
+   "خروجة": [
+    "glasses (hot only)",
+    "cap (hot only)",
+    "scarf (cold only)",
+    "cap (cold, no headscarf)",
+    "bag",
+    "watch",
+    "necklace (women)"
+   ],
+   "مناسبة": [
+    "necklace (women)",
+    "bag",
+    "watch",
+    "belt (men)"
+   ],
+   "البيت": [],
+   "no place chosen": [
+    "watch",
+    "bag",
+    "glasses (hot only)",
+    "scarf (cold only)",
+    "belt"
+   ]
+  },
+  "never": [
+   "belt with a dress",
+   "cap with a headscarf",
+   "scarf with a headscarf",
+   "brown belt with black shoes, or the reverse"
+  ]
+ },
+ "wardrobe_progress_goals": {
+  "women": {
+   "top": 3,
+   "bottom": 2,
+   "shoes": 1,
+   "hijab": 2
+  },
+  "men": {
+   "top": 3,
+   "bottom": 2,
+   "shoes": 1
+  },
+  "shown_until_own_pieces": 8
+ },
+ "shopping": {
+  "good_outfit_from_score": 0.74,
+  "most_suggestions": 3,
+  "most_accessories": 1
+ }
+}

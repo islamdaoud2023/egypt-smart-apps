@@ -1,20 +1,376 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>منصة تطبيقاتي المصرية — دولابي وسفرتي ومطبخي</title>
-  <meta name="description" content="ثلاثة تطبيقات مصرية سهلة وسريعة ومحدّثة سحابيًا بدون إعادة تثبيت: دولابي لتنسيق الملابس بالصور، سفرتي لدليل السفر من مصر، ومطبخي للطبخ السهل للمبتدئين.">
-  <meta name="theme-color" content="#F8F5EF">
-  <link rel="stylesheet" href="./assets/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>البس ايه · عايز اسافر · ناكل ايه بكرا</title>
+  <meta name="description" content="ثلاثة تطبيقات مصرية بسيطة وسريعة: البس ايه لتنسيق هدومك من صورها، عايز اسافر لدليل السفر من مصر، وناكل ايه بكرا للطبخ خطوة بخطوة.">
+  <meta name="theme-color" content="#F7F3EE">
+  <link rel="icon" href="albes-eh/icons/favicon-64.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F6F1E9;
+      --surface: #FFFFFF;
+      --text: #1F1A17;
+      --muted: #655B54;
+      --border: #E5DCD0;
+      --plum: #3B1E3A;
+      --plum-gold: #C9A96E;
+      --navy: #0F2233;
+      --navy-gold: #B8935A;
+      --terra: #B5552E;
+      --terra-gold: #D9A441;
+      --shadow: 0 12px 32px rgba(31, 26, 23, 0.08);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #141110;
+        --surface: #1F1B19;
+        --text: #F5EFE7;
+        --muted: #BFB4A8;
+        --border: #332C28;
+        --shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+      }
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 28px 18px 56px;
+    }
+    header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 32px;
+      padding-top: 8px;
+    }
+    h1 {
+      font-family: 'Amiri', Georgia, serif;
+      font-size: clamp(2rem, 5vw, 3.1rem);
+      line-height: 1.25;
+      margin: 0 0 10px;
+      font-weight: 700;
+      letter-spacing: 0;
+    }
+    .lead {
+      color: var(--muted);
+      font-size: clamp(1rem, 2.2vw, 1.125rem);
+      margin: 0;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+    }
+    @media (min-width: 900px) {
+      .grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+      }
+    }
+    .app-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: var(--shadow);
+      transition: transform 0.2s ease;
+    }
+    @media (hover: hover) {
+      .app-card:hover { transform: translateY(-3px); }
+    }
+    .card-media {
+      position: relative;
+      height: 220px;
+      background-color: var(--accent);
+      overflow: hidden;
+    }
+    .card-media img.photo {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .card-scrim {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(15, 12, 12, 0.14) 0%, rgba(15, 12, 12, 0.78) 100%);
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 16px 18px;
+    }
+    .logo-tile {
+      width: 68px;
+      height: 68px;
+      border-radius: 16px;
+      background: var(--accent);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      padding: 6px;
+    }
+    .logo-tile img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+    .media-title {
+      color: #FFFFFF;
+      text-align: right;
+      flex: 1;
+    }
+    .media-title h2 {
+      font-family: 'Amiri', Georgia, serif;
+      font-size: 1.75rem;
+      line-height: 1.2;
+      margin: 0 0 2px;
+      font-weight: 700;
+    }
+    .media-title span {
+      font-size: 0.875rem;
+      color: rgba(255, 255, 255, 0.88);
+    }
+    .card-body {
+      padding: 18px 20px 20px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 14px;
+    }
+    .card-desc {
+      margin: 0;
+      font-size: 0.98rem;
+      color: var(--text);
+    }
+    .card-points {
+      margin: 0;
+      padding: 0 18px 0 0;
+      color: var(--muted);
+      font-size: 0.9rem;
+      display: grid;
+      gap: 4px;
+    }
+    .actions {
+      margin-top: auto;
+      display: grid;
+      gap: 10px;
+      padding-top: 6px;
+    }
+    .btn {
+      min-height: 48px;
+      padding: 10px 18px;
+      border-radius: 14px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.98rem;
+      border: 1.5px solid transparent;
+      transition: opacity 0.15s ease, background-color 0.15s ease;
+    }
+    .btn:active { opacity: 0.88; }
+    .btn-primary {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .btn-secondary:hover {
+      border-color: var(--accent);
+    }
+    .btn:focus-visible, a:focus-visible {
+      outline: 3px solid var(--terra-gold);
+      outline-offset: 2px;
+    }
+    .card-plum { --accent: var(--plum); --tile-bg: var(--plum); }
+    .card-navy { --accent: var(--navy); --tile-bg: var(--navy); }
+    .card-terra { --accent: var(--terra); --tile-bg: #F6EFE4; }
+    .card-media .logo-tile { background: var(--tile-bg); }
+
+    .owner-strip {
+      margin-top: 28px;
+      padding: 20px 22px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .owner-strip h3 {
+      font-family: 'Amiri', Georgia, serif;
+      font-size: 1.45rem;
+      margin: 0 0 2px;
+    }
+    .owner-strip p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.93rem;
+    }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+    footer a {
+      color: var(--text);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      padding: 0 6px;
+    }
+    .archive-note {
+      margin-top: 8px;
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 4px 10px;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        transition: none !important;
+        animation: none !important;
+      }
+      .app-card:hover { transform: none; }
+    }
+  </style>
 </head>
-<body data-theme="hub">
-  <div id="studio-bar-mount"></div>
-  <main class="app-shell wide" id="app-root">
-    <div class="card" style="text-align:center;padding:42px 20px;">جاري تحميل التطبيقات...</div>
-  </main>
-  <script src="./assets/cloud.js"></script>
-  <script src="./assets/icons.js"></script>
-  <script src="./assets/hub.js"></script>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>ثلاثة تطبيقات لكل يوم في مصر</h1>
+      <p class="lead">مصممة عشان تكون أسهل ما يمكن ومن غير تسجيل دخول ولا خطوات معقدة. كل التعديلات والبيانات بتوصل للتطبيقات تلقائي من غير ما تثبت تحديث جديد.</p>
+    </header>
+
+    <main class="grid" aria-label="التطبيقات الثلاثة">
+      <article class="app-card card-plum">
+        <div class="card-media">
+          <img class="photo" src="albes-eh/img/albes-eh_hero_women.webp" alt="ملابس متنسقة لتطبيق البس ايه" loading="eager">
+          <div class="card-scrim">
+            <div class="media-title">
+              <h2>البس ايه</h2>
+              <span>اختار طقمك من هدومك</span>
+            </div>
+            <div class="logo-tile">
+              <img src="albes-eh/img/albes-eh_logo.webp" alt="شعار البس ايه">
+            </div>
+          </div>
+        </div>
+        <div class="card-body">
+          <p class="card-desc">صوّر هدومك مرة واحدة، وكل يوم التطبيق يطلعلك أنسب طقم حسب المكان والجو، وكمان يوريك الإكسسوارات اللي تليق عليه.</p>
+          <ul class="card-points">
+            <li>صورك بتفضل على موبايلك وبس</li>
+            <li>صيغة مناسبة للحريمي وللرجالي</li>
+            <li>يشتغل من غير نت بعد أول زيارة</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" href="albes-eh/">افتح البس ايه</a>
+            <a class="btn btn-secondary" href="downloads/albes-eh.apk" download>تحميل للأندرويد (<bdi dir="ltr">APK</bdi>)</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="app-card card-navy">
+        <div class="card-media">
+          <img class="photo" src="ayez-asafer/img/ayez-asafer_hero.webp" alt="منظر من شباك الطيارة لتطبيق عايز اسافر" loading="eager">
+          <div class="card-scrim">
+            <div class="media-title">
+              <h2>عايز اسافر</h2>
+              <span>دليل السفر للمصريين</span>
+            </div>
+            <div class="logo-tile">
+              <img src="ayez-asafer/img/ayez-asafer_logo.webp" alt="شعار عايز اسافر">
+            </div>
+          </div>
+        </div>
+        <div class="card-body">
+          <p class="card-desc">اختار الدولة، وشوف خطوات الفيزا الرسمية وأسعار الطيران والفنادق والورق المطلوب من مصر في صفحة واحدة مرتبة.</p>
+          <ul class="card-points">
+            <li>١٦ دولة و١١ ورقة من مصر</li>
+            <li>لينكات رسمية وشرح بعد ما تفتحها</li>
+            <li>مقارنة أسعار شركات الطيران والفنادق</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" href="ayez-asafer/">افتح عايز اسافر</a>
+            <a class="btn btn-secondary" href="downloads/ayez-asafer.apk" download>تحميل للأندرويد (<bdi dir="ltr">APK</bdi>)</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="app-card card-terra">
+        <div class="card-media">
+          <img class="photo" src="nakol-eh-bokra/img/nakol-eh-bokra_hero.webp" alt="أكلة بيتي مصرية لتطبيق ناكل ايه بكرا" loading="eager">
+          <div class="card-scrim">
+            <div class="media-title">
+              <h2>ناكل ايه بكرا</h2>
+              <span>اطبخ باللي عندك في البيت</span>
+            </div>
+            <div class="logo-tile">
+              <img src="nakol-eh-bokra/img/nakol-eh-bokra_logo.webp" alt="شعار ناكل ايه بكرا">
+            </div>
+          </div>
+        </div>
+        <div class="card-body">
+          <p class="card-desc">علّم على المكونات اللي في المطبخ والتلاجة، وهيطلعلك أكلات جاهزة تعملها دلوقتي، ويمشي معاك خطوة بخطوة بمؤقّت جوه الشاشة.</p>
+          <ul class="card-points">
+            <li>٩٣ أكلة بيتي و٤١ مكون</li>
+            <li>١٧ أكلة سريعة ورخيصة في أقل من ١٠ دقايق</li>
+            <li>بدائل لو ناقصك مكون وقايمة مشتريات</li>
+          </ul>
+          <div class="actions">
+            <a class="btn btn-primary" href="nakol-eh-bokra/">افتح ناكل ايه بكرا</a>
+            <a class="btn btn-secondary" href="downloads/nakol-eh-bokra.apk" download>تحميل للأندرويد (<bdi dir="ltr">APK</bdi>)</a>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <section class="owner-strip" aria-label="تحديث التطبيقات">
+      <div>
+        <h3>إدارة التطبيقات والتحديثات</h3>
+        <p>شغّل أو اقفل أي ميزة، عدّل الأسعار أو البلاد أو الأكلات، وانزل التنبيهات لكل الموبايلات من غير ما حد يعيد تثبيت التطبيق.</p>
+      </div>
+      <a class="btn btn-primary" style="--accent:#1F2A33;" href="admin/">افتح لوحة الإدارة</a>
+    </section>
+
+    <footer>
+      <div>بدون حسابات ولا إعلانات · يشتغل من الموبايل والكمبيوتر · آخر تحديث ديسمبر ٢٠٢٦</div>
+      <div class="archive-note">
+        <span>النسخة الأولى القديمة (محفوظة):</span>
+        <a href="dolabi/">دولابي</a>
+        <a href="safarty/">سفرتي</a>
+        <a href="matbakhy/">مطبخي</a>
+      </div>
+    </footer>
+  </div>
 </body>
 </html>

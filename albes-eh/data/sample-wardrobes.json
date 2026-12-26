@@ -1,0 +1,228 @@
+{
+ "women": [
+  {
+   "type": "top",
+   "colour_ar": "كريمي",
+   "hex": "#efe5cf",
+   "photo": "albes-eh_type_top_women.webp"
+  },
+  {
+   "type": "bottom",
+   "colour_ar": "بيج",
+   "hex": "#d8c6a6",
+   "photo": "albes-eh_type_bottom_women.webp"
+  },
+  {
+   "type": "dress",
+   "colour_ar": "باذنجاني",
+   "hex": "#4a2341",
+   "photo": "albes-eh_type_dress.webp"
+  },
+  {
+   "type": "layer",
+   "colour_ar": "بيج",
+   "hex": "#d8c6a6",
+   "photo": "albes-eh_type_layer_women.webp"
+  },
+  {
+   "type": "hijab",
+   "colour_ar": "بيج",
+   "hex": "#d8c6a6",
+   "photo": "albes-eh_type_hijab.webp"
+  },
+  {
+   "type": "shoes",
+   "colour_ar": "بيج",
+   "hex": "#d8c6a6",
+   "photo": "albes-eh_type_shoes_women.webp"
+  },
+  {
+   "type": "top",
+   "colour_ar": "أبيض",
+   "hex": "#f4f4f1",
+   "photo": "albes-eh_s_top_women_f4f4f1.webp"
+  },
+  {
+   "type": "top",
+   "colour_ar": "وردي",
+   "hex": "#f1a6b7",
+   "photo": "albes-eh_s_top_women_f1a6b7.webp"
+  },
+  {
+   "type": "top",
+   "colour_ar": "كحلي",
+   "hex": "#1f2a46",
+   "photo": "albes-eh_s_top_women_1f2a46.webp"
+  },
+  {
+   "type": "bottom",
+   "colour_ar": "جينز",
+   "hex": "#4b6b91",
+   "photo": "albes-eh_s_bottom_women_4b6b91.webp"
+  },
+  {
+   "type": "bottom",
+   "colour_ar": "أسود",
+   "hex": "#1c1c1e",
+   "photo": "albes-eh_s_bottom_women_1c1c1e.webp"
+  },
+  {
+   "type": "dress",
+   "colour_ar": "بترولي",
+   "hex": "#1f5660",
+   "photo": "albes-eh_s_dress_1f5660.webp"
+  },
+  {
+   "type": "hijab",
+   "colour_ar": "أسود",
+   "hex": "#1c1c1e",
+   "photo": "albes-eh_s_hijab_1c1c1e.webp"
+  },
+  {
+   "type": "hijab",
+   "colour_ar": "رمادي فاتح",
+   "hex": "#c8c8c6",
+   "photo": "albes-eh_s_hijab_c8c8c6.webp"
+  },
+  {
+   "type": "shoes",
+   "colour_ar": "بني",
+   "hex": "#6a4a31",
+   "photo": "albes-eh_s_shoes_women_6a4a31.webp"
+  },
+  {
+   "type": "shoes",
+   "colour_ar": "أسود",
+   "hex": "#1c1c1e",
+   "photo": "albes-eh_s_shoes_women_1c1c1e.webp"
+  },
+  {
+   "type": "bag",
+   "colour_ar": "بيج",
+   "hex": "#d8c6a6",
+   "photo": "albes-eh_s_bag_d8c6a6.webp"
+  },
+  {
+   "type": "necklace",
+   "colour_ar": "دهبي",
+   "hex": "#d4af37",
+   "photo": "albes-eh_s_necklace_d4af37.webp"
+  },
+  {
+   "type": "watch",
+   "colour_ar": "دهبي",
+   "hex": "#d4af37",
+   "photo": "albes-eh_s_watch_d4af37.webp"
+  },
+  {
+   "type": "glasses",
+   "colour_ar": "أسود",
+   "hex": "#1c1c1e",
+   "photo": "albes-eh_s_glasses_1c1c1e.webp"
+  },
+  {
+   "type": "belt",
+   "colour_ar": "بني",
+   "hex": "#6a4a31",
+   "photo": "albes-eh_s_belt_6a4a31.webp"
+  }
+ ],
+ "men": [
+  {
+   "type": "top",
+   "colour_ar": "أبيض",
+   "hex": "#f4f4f1",
+   "photo": "albes-eh_type_top_men.webp"
+  },
+  {
+   "type": "bottom",
+   "colour_ar": "رمادي غامق",
+   "hex": "#48484c",
+   "photo": "albes-eh_type_bottom_men.webp"
+  },
+  {
+   "type": "layer",
+   "colour_ar": "جملي",
+   "hex": "#b4884e",
+   "photo": "albes-eh_type_layer_men.webp"
+  },
+  {
+   "type": "shoes",
+   "colour_ar": "بني",
+   "hex": "#6a4a31",
+   "photo": "albes-eh_type_shoes_men.webp"
+  },
+  {
+   "type": "top",
+   "colour_ar": "كحلي",
+   "hex": "#1f2a46",
+   "photo": "albes-eh_s_top_men_1f2a46.webp"
+  },
+  {
+   "type": "top",
+   "colour_ar": "لبني",
+   "hex": "#a9c8e6",
+   "photo": "albes-eh_s_top_men_a9c8e6.webp"
+  },
+  {
+   "type": "top",
+   "colour_ar": "نبيتي",
+   "hex": "#6d1f2c",
+   "photo": "albes-eh_s_top_men_6d1f2c.webp"
+  },
+  {
+   "type": "bottom",
+   "colour_ar": "جينز",
+   "hex": "#4b6b91",
+   "photo": "albes-eh_s_bottom_men_4b6b91.webp"
+  },
+  {
+   "type": "bottom",
+   "colour_ar": "بيج",
+   "hex": "#d8c6a6",
+   "photo": "albes-eh_s_bottom_men_d8c6a6.webp"
+  },
+  {
+   "type": "layer",
+   "colour_ar": "أسود",
+   "hex": "#1c1c1e",
+   "photo": "albes-eh_s_layer_men_1c1c1e.webp"
+  },
+  {
+   "type": "shoes",
+   "colour_ar": "أسود",
+   "hex": "#1c1c1e",
+   "photo": "albes-eh_s_shoes_men_1c1c1e.webp"
+  },
+  {
+   "type": "watch",
+   "colour_ar": "بني",
+   "hex": "#6a4a31",
+   "photo": "albes-eh_s_watch_6a4a31.webp"
+  },
+  {
+   "type": "belt",
+   "colour_ar": "بني",
+   "hex": "#6a4a31",
+   "photo": "albes-eh_s_belt_6a4a31.webp"
+  },
+  {
+   "type": "cap",
+   "colour_ar": "كحلي",
+   "hex": "#1f2a46",
+   "photo": "albes-eh_s_cap_1f2a46.webp"
+  },
+  {
+   "type": "glasses",
+   "colour_ar": "أسود",
+   "hex": "#1c1c1e",
+   "photo": "albes-eh_s_glasses_1c1c1e.webp"
+  },
+  {
+   "type": "scarf",
+   "colour_ar": "رمادي",
+   "hex": "#8b8b8b",
+   "photo": "albes-eh_s_scarf_8b8b8b.webp"
+  }
+ ]
+}

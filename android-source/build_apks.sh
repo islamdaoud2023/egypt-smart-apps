@@ -32,19 +32,55 @@ build_apk() {
   local PKG="$2"
   local LABEL="$3"
   local COLOR="$4"
-  local TARGET_URL="$5"
-  local KEEP_ON="$6"
-  local ICON_PATH_DATA="$7"
+  local BG_COLOR="$5"
+  local TARGET_URL="$6"
+  local KEEP_ON="$7"
+  local ICON_BG="${8:-$COLOR}"
 
   echo "==> Building ${SLUG}.apk (${PKG})"
   local DIR="${WORK_ROOT}/${SLUG}"
   rm -rf "${DIR}"
   mkdir -p "${DIR}/src/${PKG//./\/}" \
            "${DIR}/res/drawable" \
+           "${DIR}/res/drawable-nodpi" \
            "${DIR}/res/values" \
+           "${DIR}/res/mipmap-mdpi" \
+           "${DIR}/res/mipmap-hdpi" \
+           "${DIR}/res/mipmap-xhdpi" \
+           "${DIR}/res/mipmap-xxhdpi" \
+           "${DIR}/res/mipmap-xxxhdpi" \
            "${DIR}/res/mipmap-anydpi-v26" \
            "${DIR}/obj" \
            "${DIR}/dex"
+
+  # Generate PNG mipmaps from official icon-512.png and adaptive foreground from logo-full.png
+  python3 - "${REPO_ROOT}/${SLUG}/icons/icon-512.png" "${REPO_ROOT}/${SLUG}/icons/logo-full.png" "${DIR}/res" <<'PYEOF'
+import sys, os
+from PIL import Image
+
+icon_path, logo_path, res_dir = sys.argv[1], sys.argv[2], sys.argv[3]
+icon = Image.open(icon_path).convert("RGBA")
+for folder, size in [
+    ("mipmap-mdpi", 48),
+    ("mipmap-hdpi", 72),
+    ("mipmap-xhdpi", 96),
+    ("mipmap-xxhdpi", 144),
+    ("mipmap-xxxhdpi", 192),
+]:
+    out = icon.resize((size, size), Image.LANCZOS)
+    out.save(os.path.join(res_dir, folder, "ic_launcher.png"), "PNG")
+
+# Adaptive icon foreground: 432x432 canvas with logo safely centred inside 264x264 (within 288px safe zone)
+logo = Image.open(logo_path).convert("RGBA")
+bbox = logo.getbbox()
+if bbox:
+    logo = logo.crop(bbox)
+logo.thumbnail((264, 264), Image.LANCZOS)
+canvas = Image.new("RGBA", (432, 432), (0, 0, 0, 0))
+offset = ((432 - logo.width) // 2, (432 - logo.height) // 2)
+canvas.paste(logo, offset, logo)
+canvas.save(os.path.join(res_dir, "drawable-nodpi", "ic_launcher_fg.png"), "PNG")
+PYEOF
 
   cat > "${DIR}/res/values/strings.xml" <<EOF
 <?xml version="1.0" encoding="utf-8"?>
@@ -60,8 +96,8 @@ EOF
     <item name="android:colorPrimary">${COLOR}</item>
     <item name="android:colorPrimaryDark">${COLOR}</item>
     <item name="android:statusBarColor">${COLOR}</item>
-    <item name="android:navigationBarColor">#FAF7F2</item>
-    <item name="android:windowBackground">#FAF7F2</item>
+    <item name="android:navigationBarColor">${BG_COLOR}</item>
+    <item name="android:windowBackground">${BG_COLOR}</item>
   </style>
 </resources>
 EOF
@@ -77,19 +113,6 @@ EOF
 </vector>
 EOF
 
-  cat > "${DIR}/res/drawable/ic_launcher_fg.xml" <<EOF
-<?xml version="1.0" encoding="utf-8"?>
-<vector xmlns:android="http://schemas.android.com/apk/res/android"
-    android:width="108dp"
-    android:height="108dp"
-    android:viewportWidth="108"
-    android:viewportHeight="108">
-  <group android:translateX="24" android:translateY="24" android:scaleX="2.5" android:scaleY="2.5">
-    ${ICON_PATH_DATA}
-  </group>
-</vector>
-EOF
-
   cat > "${DIR}/res/mipmap-anydpi-v26/ic_launcher.xml" <<EOF
 <?xml version="1.0" encoding="utf-8"?>
 <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
@@ -102,7 +125,7 @@ EOF
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     package="${PKG}"
-    android:versionCode="1"
+    android:versionCode="2"
     android:versionName="1.0.0">
 
   <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35" />
@@ -112,6 +135,7 @@ EOF
   <uses-permission android:name="android.permission.CAMERA" />
   <uses-permission android:name="android.permission.RECORD_AUDIO" />
   <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS" />
+  <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
 
   <uses-feature android:name="android.hardware.camera" android:required="false" />
   <uses-feature android:name="android.hardware.microphone" android:required="false" />
@@ -123,6 +147,10 @@ EOF
     <intent>
       <action android:name="android.intent.action.VIEW" />
       <data android:scheme="https" />
+    </intent>
+    <intent>
+      <action android:name="android.intent.action.VIEW" />
+      <data android:scheme="whatsapp" />
     </intent>
   </queries>
 
@@ -155,10 +183,14 @@ import android.Manifest;
 import android.annotation.SuppressLint;
 import android.app.Activity;
 import android.content.ContentValues;
+import android.content.Context;
 import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.graphics.Color;
 import android.graphics.Typeface;
+import android.net.ConnectivityManager;
+import android.net.Network;
+import android.net.NetworkCapabilities;
 import android.net.Uri;
 import android.os.Bundle;
 import android.provider.MediaStore;
@@ -166,6 +198,7 @@ import android.util.TypedValue;
 import android.view.Gravity;
 import android.view.View;
 import android.view.WindowManager;
+import android.webkit.DownloadListener;
 import android.webkit.PermissionRequest;
 import android.webkit.ValueCallback;
 import android.webkit.WebChromeClient;
@@ -193,6 +226,26 @@ public class MainActivity extends Activity {
     private ValueCallback<Uri[]> fileCallback;
     private Uri cameraImageUri;
 
+    private boolean isOnline() {
+        try {
+            ConnectivityManager cm = (ConnectivityManager) getSystemService(Context.CONNECTIVITY_SERVICE);
+            if (cm == null) return true;
+            Network net = cm.getActiveNetwork();
+            if (net == null) return false;
+            NetworkCapabilities caps = cm.getNetworkCapabilities(net);
+            return caps != null && caps.hasCapability(NetworkCapabilities.NET_CAPABILITY_INTERNET);
+        } catch (Exception e) {
+            return true;
+        }
+    }
+
+    private void applyCacheMode() {
+        if (webView == null) return;
+        webView.getSettings().setCacheMode(
+                isOnline() ? WebSettings.LOAD_DEFAULT : WebSettings.LOAD_CACHE_ELSE_NETWORK
+        );
+    }
+
     @SuppressLint("SetJavaScriptEnabled")
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -203,9 +256,10 @@ public class MainActivity extends Activity {
         }
 
         getWindow().setStatusBarColor(Color.parseColor("${COLOR}"));
+        getWindow().setNavigationBarColor(Color.parseColor("${BG_COLOR}"));
 
         FrameLayout root = new FrameLayout(this);
-        root.setBackgroundColor(Color.parseColor("#FAF7F2"));
+        root.setBackgroundColor(Color.parseColor("${BG_COLOR}"));
         root.setLayoutDirection(View.LAYOUT_DIRECTION_RTL);
 
         webView = new WebView(this);
@@ -216,11 +270,11 @@ public class MainActivity extends Activity {
         s.setAllowFileAccess(false);
         s.setAllowContentAccess(true);
         s.setMediaPlaybackRequiresUserGesture(false);
-        s.setCacheMode(WebSettings.LOAD_DEFAULT);
         s.setSupportZoom(false);
         s.setUseWideViewPort(true);
         s.setLoadWithOverviewMode(true);
         s.setTextZoom(100);
+        applyCacheMode();
 
         progressBar = new ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal);
         progressBar.setMax(100);
@@ -239,18 +293,35 @@ public class MainActivity extends Activity {
 
         setContentView(root);
 
+        webView.setDownloadListener(new DownloadListener() {
+            @Override
+            public void onDownloadStart(String url, String userAgent, String contentDisposition, String mimetype, long contentLength) {
+                try {
+                    if (url != null && (url.startsWith("http://") || url.startsWith("https://"))) {
+                        startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url)));
+                    }
+                } catch (Exception ignored) {}
+            }
+        });
+
         webView.setWebViewClient(new WebViewClient() {
             @Override
             public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest request) {
                 Uri uri = request.getUrl();
-                String host = uri.getHost();
-                if (host != null && host.equalsIgnoreCase(ALLOWED_HOST)) {
+                String scheme = uri.getScheme() != null ? uri.getScheme().toLowerCase() : "";
+                String host = uri.getHost() != null ? uri.getHost().toLowerCase() : "";
+
+                if ("https".equals(scheme) && host.equals(ALLOWED_HOST)) {
                     return false;
                 }
-                try {
-                    startActivity(new Intent(Intent.ACTION_VIEW, uri));
-                } catch (Exception ignored) {}
-                return true;
+                if ("whatsapp".equals(scheme) || "mailto".equals(scheme) || "tel".equals(scheme)
+                        || "http".equals(scheme) || "https".equals(scheme)) {
+                    try {
+                        startActivity(new Intent(Intent.ACTION_VIEW, uri));
+                    } catch (Exception ignored) {}
+                    return true;
+                }
+                return false;
             }
 
             @Override
@@ -261,9 +332,16 @@ public class MainActivity extends Activity {
             @Override
             public void onReceivedError(WebView view, WebResourceRequest request, WebResourceError error) {
                 if (request.isForMainFrame()) {
-                    webView.setVisibility(View.GONE);
-                    offlineView.setVisibility(View.VISIBLE);
-                    progressBar.setVisibility(View.GONE);
+                    if (isOnline()) {
+                        webView.setVisibility(View.GONE);
+                        offlineView.setVisibility(View.VISIBLE);
+                        progressBar.setVisibility(View.GONE);
+                    } else {
+                        webView.getSettings().setCacheMode(WebSettings.LOAD_CACHE_ELSE_NETWORK);
+                        webView.setVisibility(View.GONE);
+                        offlineView.setVisibility(View.VISIBLE);
+                        progressBar.setVisibility(View.GONE);
+                    }
                 }
             }
         });
@@ -296,12 +374,12 @@ public class MainActivity extends Activity {
                 contentIntent.addCategory(Intent.CATEGORY_OPENABLE);
                 contentIntent.setType("image/*");
 
-                Intent chooser = Intent.createChooser(contentIntent, "اختر أو صوّر قطعة لبس");
+                Intent chooser = Intent.createChooser(contentIntent, "اختر صورة أو صوّر بالكاميرا");
 
                 try {
                     if (checkSelfPermission(Manifest.permission.CAMERA) == PackageManager.PERMISSION_GRANTED) {
                         ContentValues values = new ContentValues();
-                        values.put(MediaStore.Images.Media.TITLE, "dolabi_" + System.currentTimeMillis());
+                        values.put(MediaStore.Images.Media.TITLE, "${SLUG}_" + System.currentTimeMillis());
                         values.put(MediaStore.Images.Media.MIME_TYPE, "image/jpeg");
                         cameraImageUri = getContentResolver().insert(MediaStore.Images.Media.EXTERNAL_CONTENT_URI, values);
                         if (cameraImageUri != null) {
@@ -329,17 +407,23 @@ public class MainActivity extends Activity {
         webView.loadUrl(START_URL);
     }
 
+    @Override
+    protected void onResume() {
+        super.onResume();
+        applyCacheMode();
+    }
+
     private LinearLayout buildOfflineView() {
         LinearLayout layout = new LinearLayout(this);
         layout.setOrientation(LinearLayout.VERTICAL);
         layout.setGravity(Gravity.CENTER);
-        layout.setBackgroundColor(Color.parseColor("#FAF7F2"));
+        layout.setBackgroundColor(Color.parseColor("${BG_COLOR}"));
         int pad = dp(28);
         layout.setPadding(pad, pad, pad, pad);
 
         TextView title = new TextView(this);
-        title.setText("لا يوجد اتصال بالإنترنت");
-        title.setTextColor(Color.parseColor("#221E1A"));
+        title.setText("مفيش نت دلوقتي");
+        title.setTextColor(Color.parseColor("#1E1B18"));
         title.setTextSize(TypedValue.COMPLEX_UNIT_SP, 22);
         title.setTypeface(null, Typeface.BOLD);
         title.setGravity(Gravity.CENTER);
@@ -352,12 +436,14 @@ public class MainActivity extends Activity {
         desc.setPadding(0, dp(10), 0, dp(22));
 
         Button retry = new Button(this);
-        retry.setText("إعادة المحاولة");
+        retry.setText("جرّب تاني");
         retry.setTextColor(Color.WHITE);
         retry.setBackgroundColor(Color.parseColor("${COLOR}"));
         retry.setTextSize(TypedValue.COMPLEX_UNIT_SP, 17);
+        retry.setMinimumHeight(dp(48));
         retry.setPadding(dp(28), dp(14), dp(28), dp(14));
         retry.setOnClickListener(v -> {
+            applyCacheMode();
             offlineView.setVisibility(View.GONE);
             webView.setVisibility(View.VISIBLE);
             webView.loadUrl(START_URL);
@@ -437,34 +523,36 @@ EOF
     "${DIR}/aligned.apk"
 
   "${APKSIGNER}" verify --verbose "${OUT_DIR}/${SLUG}.apk" | head -n 5
+  "${AAPT2}" dump badging "${OUT_DIR}/${SLUG}.apk" | grep -E "package:|application-label:|launchable-activity:" | head -n 3
 }
 
-# Build all three Egyptian cloud-driven APKs
+# Build the three official apps using their approved crafted logos and palettes
 build_apk \
-  "dolabi" \
-  "eg.cloudapps.dolabi" \
-  "دولابي" \
-  "#9A4E2A" \
-  "https://islamdaoud2023.github.io/egypt-smart-apps/dolabi/?apk=1" \
-  "false" \
-  '<path android:fillColor="#FFFFFF" android:pathData="M12,3c1.66,0 3,1.34 3,3 0,1.31 -0.84,2.42 -2,2.83V10l8.2,5.6c0.8,0.55 0.42,1.9 -0.55,1.9H3.35c-0.97,0 -1.35,-1.35 -0.55,-1.9L11,10V7.83c0.58,-0.21 1,-0.76 1,-1.41 0,-0.83 -0.67,-1.5 -1.5,-1.5S9,5.59 9,6.42H7C7,4.53 8.53,3 10.5,3H12zM6.2,15.5h11.6L12,11.53 6.2,15.5z"/>'
+  "albes-eh" \
+  "eg.smartapps.albeseh" \
+  "البس ايه" \
+  "#3B1E3A" \
+  "#F7F3EE" \
+  "https://islamdaoud2023.github.io/egypt-smart-apps/albes-eh/?apk=1" \
+  "false"
 
 build_apk \
-  "safarty" \
-  "eg.cloudapps.safarty" \
-  "سفرتي" \
-  "#196A75" \
-  "https://islamdaoud2023.github.io/egypt-smart-apps/safarty/?apk=1" \
-  "false" \
-  '<path android:fillColor="#FFFFFF" android:pathData="M21,16v-2l-8,-5V3.5c0,-0.83 -0.67,-1.5 -1.5,-1.5S10,2.67 10,3.5V9l-8,5v2l8,-2.5V19l-2,1.5V22l3.5,-1 3.5,1v-1.5L13,19v-5.5l8,2.5z"/>'
+  "ayez-asafer" \
+  "eg.smartapps.ayezasafer" \
+  "عايز اسافر" \
+  "#0F2233" \
+  "#F5EFE5" \
+  "https://islamdaoud2023.github.io/egypt-smart-apps/ayez-asafer/?apk=1" \
+  "false"
 
 build_apk \
-  "matbakhy" \
-  "eg.cloudapps.matbakhy" \
-  "مطبخي" \
-  "#B84721" \
-  "https://islamdaoud2023.github.io/egypt-smart-apps/matbakhy/?apk=1" \
+  "nakol-eh-bokra" \
+  "eg.smartapps.nakolehbokra" \
+  "ناكل ايه بكرا" \
+  "#B5552E" \
+  "#F6EFE4" \
+  "https://islamdaoud2023.github.io/egypt-smart-apps/nakol-eh-bokra/?apk=1" \
   "true" \
-  '<path android:fillColor="#FFFFFF" android:pathData="M9,4h6v2H9zM3,9h18v2h-1v6c0,2.21 -1.79,4 -4,4H8c-2.21,0 -4,-1.79 -4,-4v-6H3V9zm3,2v6c0,1.1 0.9,2 2,2h8c1.1,0 2,-0.9 2,-2v-6H6zm1,7h10v-1H7v1zM12,6c-3.87,0 -7,1.34 -7,3h14c0,-1.66 -3.13,-3 -7,-3z"/>'
+  "#F6EFE4"
 
 ls -lh "${OUT_DIR}"/*.apk

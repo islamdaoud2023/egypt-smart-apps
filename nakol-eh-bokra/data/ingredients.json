@@ -1,0 +1,396 @@
+[
+ {
+  "group": "فراخ ولحمة وسمك وبيض",
+  "items": [
+   {
+    "id": "chicken",
+    "name": "فراخ",
+    "photo": "nakol-eh-bokra_ing_chicken.webp",
+    "main_item": true,
+    "everyday_item": false,
+    "other_search_words": "دجاج فرخه chicken",
+    "shop_search": "دجاج كامل"
+   },
+   {
+    "id": "meat",
+    "name": "لحمة",
+    "photo": "nakol-eh-bokra_ing_meat.webp",
+    "main_item": true,
+    "everyday_item": false,
+    "other_search_words": "لحم بقري كندوز meat beef",
+    "shop_search": "لحم بقري"
+   },
+   {
+    "id": "mince",
+    "name": "لحمة مفرومة",
+    "photo": "nakol-eh-bokra_ing_mince.webp",
+    "main_item": true,
+    "everyday_item": false,
+    "other_search_words": "لحم مفروم لحمه مفرومه mince",
+    "shop_search": "لحم مفروم"
+   },
+   {
+    "id": "liver",
+    "name": "كبدة",
+    "photo": "nakol-eh-bokra_ing_liver.webp",
+    "main_item": true,
+    "everyday_item": false,
+    "other_search_words": "كبده liver",
+    "shop_search": "كبدة"
+   },
+   {
+    "id": "sausage",
+    "name": "سجق",
+    "photo": "nakol-eh-bokra_ing_sausage.webp",
+    "main_item": true,
+    "everyday_item": false,
+    "other_search_words": "سجق sausage",
+    "shop_search": "سجق"
+   },
+   {
+    "id": "fish",
+    "name": "سمك",
+    "photo": "nakol-eh-bokra_ing_fish.webp",
+    "main_item": true,
+    "everyday_item": false,
+    "other_search_words": "سمك فيليه بلطي fish",
+    "shop_search": "فيليه سمك"
+   },
+   {
+    "id": "tuna",
+    "name": "تونة",
+    "photo": "nakol-eh-bokra_ing_tuna.webp",
+    "main_item": true,
+    "everyday_item": false,
+    "other_search_words": "تونه tuna",
+    "shop_search": "تونة"
+   },
+   {
+    "id": "eggs",
+    "name": "بيض",
+    "photo": "nakol-eh-bokra_ing_eggs.webp",
+    "main_item": true,
+    "everyday_item": false,
+    "other_search_words": "بيضه eggs egg",
+    "shop_search": "بيض"
+   }
+  ]
+ },
+ {
+  "group": "خضار",
+  "items": [
+   {
+    "id": "tomato",
+    "name": "طماطم",
+    "photo": "nakol-eh-bokra_ing_tomato.webp",
+    "main_item": false,
+    "everyday_item": true,
+    "other_search_words": "قوطه بندوره tomato",
+    "shop_search": "طماطم"
+   },
+   {
+    "id": "onion",
+    "name": "بصل",
+    "photo": "nakol-eh-bokra_ing_onion.webp",
+    "main_item": false,
+    "everyday_item": true,
+    "other_search_words": "onion",
+    "shop_search": "بصل"
+   },
+   {
+    "id": "potato",
+    "name": "بطاطس",
+    "photo": "nakol-eh-bokra_ing_potato.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "بطاطا potato",
+    "shop_search": "بطاطس"
+   },
+   {
+    "id": "garlic",
+    "name": "توم",
+    "photo": "nakol-eh-bokra_ing_garlic.webp",
+    "main_item": false,
+    "everyday_item": true,
+    "other_search_words": "ثوم garlic",
+    "shop_search": "ثوم"
+   },
+   {
+    "id": "pepper",
+    "name": "فلفل أخضر",
+    "photo": "nakol-eh-bokra_ing_pepper.webp",
+    "main_item": false,
+    "everyday_item": true,
+    "other_search_words": "فلفل رومي pepper",
+    "shop_search": "فلفل رومي"
+   },
+   {
+    "id": "carrot",
+    "name": "جزر",
+    "photo": "nakol-eh-bokra_ing_carrot.webp",
+    "main_item": false,
+    "everyday_item": true,
+    "other_search_words": null,
+    "shop_search": "جزر"
+   },
+   {
+    "id": "zucchini",
+    "name": "كوسة",
+    "photo": "nakol-eh-bokra_ing_zucchini.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "كوسه zucchini",
+    "shop_search": "كوسة"
+   },
+   {
+    "id": "eggplant",
+    "name": "بتنجان",
+    "photo": "nakol-eh-bokra_ing_eggplant.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "باذنجان بدنجان eggplant",
+    "shop_search": "باذنجان"
+   },
+   {
+    "id": "okra",
+    "name": "بامية",
+    "photo": "nakol-eh-bokra_ing_okra.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "بامية okra",
+    "shop_search": "بامية"
+   },
+   {
+    "id": "peas",
+    "name": "بسلة",
+    "photo": "nakol-eh-bokra_ing_peas.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "بسله بازلاء peas",
+    "shop_search": "بسلة"
+   },
+   {
+    "id": "green_beans",
+    "name": "فاصوليا خضرا",
+    "photo": "nakol-eh-bokra_ing_green_beans.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "فاصوليا خضرا",
+    "shop_search": "فاصوليا خضراء"
+   },
+   {
+    "id": "molokhia",
+    "name": "ملوخية",
+    "photo": "nakol-eh-bokra_ing_molokhia.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "ملوخيه",
+    "shop_search": "ملوخية"
+   },
+   {
+    "id": "spinach",
+    "name": "سبانخ",
+    "photo": "nakol-eh-bokra_ing_spinach.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "سبانخ spinach",
+    "shop_search": "سبانخ"
+   },
+   {
+    "id": "cauliflower",
+    "name": "قرنبيط",
+    "photo": "nakol-eh-bokra_ing_cauliflower.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "قرنبيط قرنابيط",
+    "shop_search": "قرنبيط"
+   },
+   {
+    "id": "cucumber",
+    "name": "خيار",
+    "photo": "nakol-eh-bokra_ing_cucumber.webp",
+    "main_item": false,
+    "everyday_item": true,
+    "other_search_words": null,
+    "shop_search": "خيار"
+   },
+   {
+    "id": "lemon",
+    "name": "ليمون",
+    "photo": "nakol-eh-bokra_ing_lemon.webp",
+    "main_item": false,
+    "everyday_item": true,
+    "other_search_words": null,
+    "shop_search": "ليمون"
+   },
+   {
+    "id": "parsley",
+    "name": "بقدونس",
+    "photo": "nakol-eh-bokra_ing_parsley.webp",
+    "main_item": false,
+    "everyday_item": true,
+    "other_search_words": "بقدونس",
+    "shop_search": "بقدونس"
+   },
+   {
+    "id": "coriander",
+    "name": "كزبرة خضرا",
+    "photo": "nakol-eh-bokra_ing_coriander.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "كزبره",
+    "shop_search": "كزبرة"
+   }
+  ]
+ },
+ {
+  "group": "رز ومكرونة وعيش وبقوليات",
+  "items": [
+   {
+    "id": "rice",
+    "name": "رز",
+    "photo": "nakol-eh-bokra_ing_rice.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "ارز rice",
+    "shop_search": "أرز مصري"
+   },
+   {
+    "id": "pasta",
+    "name": "مكرونة",
+    "photo": "nakol-eh-bokra_ing_pasta.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "معكرونه مكرونه pasta",
+    "shop_search": "مكرونة"
+   },
+   {
+    "id": "vermicelli",
+    "name": "شعرية",
+    "photo": "nakol-eh-bokra_ing_vermicelli.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "شعريه",
+    "shop_search": "شعرية"
+   },
+   {
+    "id": "bread",
+    "name": "عيش بلدي",
+    "photo": "nakol-eh-bokra_ing_bread.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "خبز عيش بلدي bread",
+    "shop_search": "عيش بلدي"
+   },
+   {
+    "id": "lentils",
+    "name": "عدس أصفر",
+    "photo": "nakol-eh-bokra_ing_lentils.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "عدس اصفر lentils",
+    "shop_search": "عدس أصفر"
+   },
+   {
+    "id": "fava",
+    "name": "فول مدمس",
+    "photo": "nakol-eh-bokra_ing_fava.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "فول مدمس beans",
+    "shop_search": "فول مدمس"
+   },
+   {
+    "id": "chickpeas",
+    "name": "حمص",
+    "photo": "nakol-eh-bokra_ing_chickpeas.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "حمص",
+    "shop_search": "حمص"
+   },
+   {
+    "id": "flour",
+    "name": "دقيق",
+    "photo": "nakol-eh-bokra_ing_flour.webp",
+    "main_item": false,
+    "everyday_item": true,
+    "other_search_words": null,
+    "shop_search": "دقيق"
+   }
+  ]
+ },
+ {
+  "group": "ألبان",
+  "items": [
+   {
+    "id": "cheese",
+    "name": "جبنة بيضا",
+    "photo": "nakol-eh-bokra_ing_cheese.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "جبن cheese",
+    "shop_search": "جبنة دمياطي"
+   },
+   {
+    "id": "milk",
+    "name": "لبن",
+    "photo": "nakol-eh-bokra_ing_milk.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "حليب milk",
+    "shop_search": "لبن 1 لتر"
+   },
+   {
+    "id": "yogurt",
+    "name": "زبادي",
+    "photo": "nakol-eh-bokra_ing_yogurt.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "زبادي لبن رايب yogurt",
+    "shop_search": "زبادي"
+   },
+   {
+    "id": "butter",
+    "name": "سمنة أو زبدة",
+    "photo": "nakol-eh-bokra_ing_butter.webp",
+    "main_item": false,
+    "everyday_item": true,
+    "other_search_words": "زبده سمنه butter",
+    "shop_search": "زبدة"
+   }
+  ]
+ },
+ {
+  "group": "صلصة وطحينة وخل",
+  "items": [
+   {
+    "id": "paste",
+    "name": "صلصة",
+    "photo": "nakol-eh-bokra_ing_paste.webp",
+    "main_item": false,
+    "everyday_item": true,
+    "other_search_words": "صلصه معجون طماطم",
+    "shop_search": "صلصة طماطم"
+   },
+   {
+    "id": "vinegar",
+    "name": "خل",
+    "photo": "nakol-eh-bokra_ing_vinegar.webp",
+    "main_item": false,
+    "everyday_item": true,
+    "other_search_words": null,
+    "shop_search": "خل أبيض"
+   },
+   {
+    "id": "tahini",
+    "name": "طحينة",
+    "photo": "nakol-eh-bokra_ing_tahini.webp",
+    "main_item": false,
+    "everyday_item": false,
+    "other_search_words": "طحينه طحينة",
+    "shop_search": "طحينة"
+   }
+  ]
+ }
+]
