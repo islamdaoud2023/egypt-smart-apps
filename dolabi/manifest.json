@@ -1,0 +1,10 @@
+{
+  "name": "دولابي — تنسيق الملابس بالصور",
+  "short_name": "دولابي",
+  "start_url": "./?apk=1",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#9A4E2A",
+  "lang": "ar",
+  "dir": "rtl"
+}
