@@ -1,0 +1,5 @@
+{
+  "current": "v1",
+  "note": "To publish a new version, add its folder (v2, v3...) and change current. Never delete an old folder; set current back to roll back.",
+  "versions": [ { "id": "v1", "date": "2026-12-26", "about": "First version built from the developer package of 25 December 2026" } ]
+}

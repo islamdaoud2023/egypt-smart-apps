@@ -1,0 +1,122 @@
+{
+ "note": "13 types. \"men\" and \"women\" are the names shown to each. A missing name means the type is not shown to that person.",
+ "types": [
+  {
+   "id": "top",
+   "name_men": "قميص أو تيشيرت",
+   "name_women": "بلوزة أو تيشيرت",
+   "short": "فوق",
+   "accessory": false,
+   "photo_men": "albes-eh_type_top_men.webp",
+   "photo_women": "albes-eh_type_top_women.webp"
+  },
+  {
+   "id": "bottom",
+   "name_men": "بنطلون",
+   "name_women": "بنطلون أو جيبة",
+   "short": "تحت",
+   "accessory": false,
+   "photo_men": "albes-eh_type_bottom_men.webp",
+   "photo_women": "albes-eh_type_bottom_women.webp"
+  },
+  {
+   "id": "dress",
+   "name_men": null,
+   "name_women": "فستان أو عباية",
+   "short": "فستان",
+   "accessory": false,
+   "photo_men": null,
+   "photo_women": "albes-eh_type_dress.webp"
+  },
+  {
+   "id": "layer",
+   "name_men": "جاكيت",
+   "name_women": "جاكيت أو كارديجان",
+   "short": "جاكيت",
+   "accessory": false,
+   "photo_men": "albes-eh_type_layer_men.webp",
+   "photo_women": "albes-eh_type_layer_women.webp"
+  },
+  {
+   "id": "hijab",
+   "name_men": null,
+   "name_women": "طرحة",
+   "short": "طرحة",
+   "accessory": false,
+   "photo_men": null,
+   "photo_women": "albes-eh_type_hijab.webp"
+  },
+  {
+   "id": "shoes",
+   "name_men": "جزمة",
+   "name_women": "جزمة",
+   "short": "جزمة",
+   "accessory": false,
+   "photo_men": "albes-eh_type_shoes_men.webp",
+   "photo_women": "albes-eh_type_shoes_women.webp"
+  },
+  {
+   "id": "bag",
+   "name_men": "شنطة",
+   "name_women": "شنطة",
+   "short": "شنطة",
+   "accessory": true,
+   "photo_men": null,
+   "photo_women": null
+  },
+  {
+   "id": "watch",
+   "name_men": "ساعة أو إسورة",
+   "name_women": "ساعة أو إسورة",
+   "short": "ساعة",
+   "accessory": true,
+   "photo_men": null,
+   "photo_women": null
+  },
+  {
+   "id": "necklace",
+   "name_men": null,
+   "name_women": "سلسلة أو عقد",
+   "short": "سلسلة",
+   "accessory": true,
+   "photo_men": null,
+   "photo_women": null
+  },
+  {
+   "id": "belt",
+   "name_men": "حزام",
+   "name_women": "حزام",
+   "short": "حزام",
+   "accessory": true,
+   "photo_men": null,
+   "photo_women": null
+  },
+  {
+   "id": "cap",
+   "name_men": "كاب أو طاقية",
+   "name_women": "كاب أو طاقية",
+   "short": "كاب",
+   "accessory": true,
+   "photo_men": null,
+   "photo_women": null
+  },
+  {
+   "id": "scarf",
+   "name_men": "كوفية أو سكارف",
+   "name_women": "سكارف",
+   "short": "سكارف",
+   "accessory": true,
+   "photo_men": null,
+   "photo_women": null
+  },
+  {
+   "id": "glasses",
+   "name_men": "نضارة شمس",
+   "name_women": "نضارة شمس",
+   "short": "نضارة",
+   "accessory": true,
+   "photo_men": null,
+   "photo_women": null
+  }
+ ]
+}

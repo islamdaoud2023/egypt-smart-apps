@@ -1,0 +1,765 @@
+{
+ "note": "{…} marks a value filled in by the app, such as a number or a name. Counting phrases change with the number.",
+ "rows": [
+  {
+   "screen": "Difficulty",
+   "text": "سهلة جدًا"
+  },
+  {
+   "screen": "Difficulty",
+   "text": "سهلة"
+  },
+  {
+   "screen": "Difficulty",
+   "text": "محتاجة تركيز"
+  },
+  {
+   "screen": "Meals",
+   "text": "فطار"
+  },
+  {
+   "screen": "Meals",
+   "text": "غدا"
+  },
+  {
+   "screen": "Meals",
+   "text": "عشا"
+  },
+  {
+   "screen": "Meals",
+   "text": "أطباق جانبية"
+  },
+  {
+   "screen": "Meals",
+   "text": "حلو"
+  },
+  {
+   "screen": "Time",
+   "text": "ساعة"
+  },
+  {
+   "screen": "Time",
+   "text": "ساعتين"
+  },
+  {
+   "screen": "Time",
+   "text": "{…} ساعات"
+  },
+  {
+   "screen": "Time",
+   "text": "وربع"
+  },
+  {
+   "screen": "Time",
+   "text": "ونص"
+  },
+  {
+   "screen": "Time",
+   "text": "دقيقة"
+  },
+  {
+   "screen": "Time",
+   "text": "دقيقتين"
+  },
+  {
+   "screen": "Time",
+   "text": "{…} دقايق"
+  },
+  {
+   "screen": "Time",
+   "text": "{…} دقيقة"
+  },
+  {
+   "screen": "Counts",
+   "text": "أكلة واحدة جاهزة"
+  },
+  {
+   "screen": "Counts",
+   "text": "أكلتين جاهزين"
+  },
+  {
+   "screen": "Counts",
+   "text": "أكلات جاهزة"
+  },
+  {
+   "screen": "Counts",
+   "text": "أكلة جاهزة"
+  },
+  {
+   "screen": "Counts",
+   "text": "أكلة واحدة"
+  },
+  {
+   "screen": "Counts",
+   "text": "أكلتين"
+  },
+  {
+   "screen": "Counts",
+   "text": "{…} أكلات"
+  },
+  {
+   "screen": "Counts",
+   "text": "{…} أكلة"
+  },
+  {
+   "screen": "Update message",
+   "text": "وصل تحديث جديد للأكلات"
+  },
+  {
+   "screen": "Results",
+   "text": "بالفراخ"
+  },
+  {
+   "screen": "Results",
+   "text": "باللحمة"
+  },
+  {
+   "screen": "Results",
+   "text": "باللحمة المفرومة"
+  },
+  {
+   "screen": "Results",
+   "text": "بالكبدة"
+  },
+  {
+   "screen": "Results",
+   "text": "بالسجق"
+  },
+  {
+   "screen": "Results",
+   "text": "بالسمك"
+  },
+  {
+   "screen": "Results",
+   "text": "بالتونة"
+  },
+  {
+   "screen": "Results",
+   "text": "بالبيض"
+  },
+  {
+   "screen": "Page titles",
+   "text": "كل الأكلات"
+  },
+  {
+   "screen": "Page titles",
+   "text": "اختار أي أكلة وابدأ"
+  },
+  {
+   "screen": "Page titles",
+   "text": "سريعة ورخيصة"
+  },
+  {
+   "screen": "Page titles",
+   "text": "جاهزة في ١٠ دقايق أو أقل، من حاجات موجودة في أغلب البيوت. الأسرع الأول."
+  },
+  {
+   "screen": "Page titles",
+   "text": "أكلاتك المفضلة"
+  },
+  {
+   "screen": "Page titles",
+   "text": "الأكلات اللي حفظتها"
+  },
+  {
+   "screen": "Header",
+   "text": "رجوع"
+  },
+  {
+   "screen": "Header",
+   "text": "ناكل ايه بكرا"
+  },
+  {
+   "screen": "Header",
+   "text": "المفضلة"
+  },
+  {
+   "screen": "Dish card",
+   "text": "ناقصك: {…}"
+  },
+  {
+   "screen": "Dish card",
+   "text": "عندك كل حاجة{…}"
+  },
+  {
+   "screen": "Dish card",
+   "text": "{…} بدل {…}"
+  },
+  {
+   "screen": "Home, fast meals",
+   "text": "أكلات سريعة ورخيصة"
+  },
+  {
+   "screen": "Home, fast meals",
+   "text": "{…} أكلة في ١٠ دقايق أو أقل، بين {…} و{…} جنيه"
+  },
+  {
+   "screen": "Home, bottom bar",
+   "text": "{…} جاهزة{…}"
+  },
+  {
+   "screen": "Home, bottom bar",
+   "text": "• {…} ناقصها حاجة بسيطة"
+  },
+  {
+   "screen": "Home, bottom bar",
+   "text": "{…} ناقصها حاجة بسيطة"
+  },
+  {
+   "screen": "Home, bottom bar",
+   "text": "زود حاجات كمان عشان نلاقيلك أكلات"
+  },
+  {
+   "screen": "Home, bottom bar",
+   "text": "اللي اخترته"
+  },
+  {
+   "screen": "Home, bottom bar",
+   "text": "شيل {…}"
+  },
+  {
+   "screen": "Home, bottom bar",
+   "text": "وريني الأكلات"
+  },
+  {
+   "screen": "Home, bottom bar",
+   "text": "امسح"
+  },
+  {
+   "screen": "Home, bottom bar",
+   "text": "اختار الحاجات اللي عندك من تحت"
+  },
+  {
+   "screen": "Home, bottom bar",
+   "text": "كل الأكلات"
+  },
+  {
+   "screen": "Home, continue",
+   "text": "اقفل"
+  },
+  {
+   "screen": "Home, continue",
+   "text": "كمّل من مكان ما وقفت"
+  },
+  {
+   "screen": "Home, continue",
+   "text": "الخطوة {…} من {…}"
+  },
+  {
+   "screen": "Home",
+   "text": "دور على حاجة عندك أو على أكلة"
+  },
+  {
+   "screen": "Home",
+   "text": "امسح البحث"
+  },
+  {
+   "screen": "Home",
+   "text": "إيه اللي عندك في المطبخ؟"
+  },
+  {
+   "screen": "Home",
+   "text": "دوس على الحاجات الموجودة، وإحنا نقولك نطبخ إيه."
+  },
+  {
+   "screen": "Home",
+   "text": "الملح والزيت والسكر والبهارات محسوبين موجودين."
+  },
+  {
+   "screen": "Home",
+   "text": "اختار من اللي عندك"
+  },
+  {
+   "screen": "Home",
+   "text": "أو اطبخ على طول"
+  },
+  {
+   "screen": "Home",
+   "text": "مفيش حاجة بالاسم ده"
+  },
+  {
+   "screen": "Home",
+   "text": "جرب كلمة تانية."
+  },
+  {
+   "screen": "Home",
+   "text": "أو شوف كل الأكلات"
+  },
+  {
+   "screen": "Home, search",
+   "text": "شوف كل الـ{…} أكلة"
+  },
+  {
+   "screen": "Results",
+   "text": "كله"
+  },
+  {
+   "screen": "Results",
+   "text": "اختارلي أكلة"
+  },
+  {
+   "screen": "Results",
+   "text": "اختارلي"
+  },
+  {
+   "screen": "Results",
+   "text": "أكلات {…}"
+  },
+  {
+   "screen": "Results",
+   "text": "وكمان جاهزة بالحاجات اللي عندك"
+  },
+  {
+   "screen": "Results",
+   "text": "جاهزة بالحاجات اللي عندك"
+  },
+  {
+   "screen": "Results",
+   "text": "ناقصها حاجة أو اتنين بس"
+  },
+  {
+   "screen": "Results",
+   "text": "تقدر تطبخ دلوقتي"
+  },
+  {
+   "screen": "Results",
+   "text": "قربت جدًا"
+  },
+  {
+   "screen": "Results",
+   "text": "محتاجين حاجات أكتر"
+  },
+  {
+   "screen": "Results",
+   "text": "، و{…} ناقصها حاجة بسيطة"
+  },
+  {
+   "screen": "Results",
+   "text": "دول ناقصهم حاجة أو اتنين بس، مكتوبين تحت كل أكلة"
+  },
+  {
+   "screen": "Results",
+   "text": "لسه مفيش أكلات بالحاجات دي"
+  },
+  {
+   "screen": "Results",
+   "text": "زود حاجات كمان من المطبخ، زي بصل أو طماطم أو رز."
+  },
+  {
+   "screen": "Results",
+   "text": "ارجع اختار حاجات"
+  },
+  {
+   "screen": "Results",
+   "text": "أو شوف كل الأكلات"
+  },
+  {
+   "screen": "Lists of dishes",
+   "text": "دور على أكلة أو على حاجة فيها، مثلًا: رز"
+  },
+  {
+   "screen": "Lists of dishes",
+   "text": "دور على أكلة"
+  },
+  {
+   "screen": "Lists of dishes",
+   "text": "امسح البحث"
+  },
+  {
+   "screen": "Lists of dishes",
+   "text": "كله"
+  },
+  {
+   "screen": "Lists of dishes",
+   "text": "أقل من ٣٠ دقيقة"
+  },
+  {
+   "screen": "Lists of dishes",
+   "text": "مفيش أكلة بالاسم ده لسه."
+  },
+  {
+   "screen": "Lists of dishes",
+   "text": "حوالي {…} لفردين"
+  },
+  {
+   "screen": "Lists of dishes",
+   "text": "الملح والزيت والسكر والبهارات محسوبين موجودين."
+  },
+  {
+   "screen": "Lists of dishes",
+   "text": "لسه مفيش أكلات محفوظة"
+  },
+  {
+   "screen": "Lists of dishes",
+   "text": "افتح أي أكلة ودوس على القلب، وهتلاقيها هنا على طول."
+  },
+  {
+   "screen": "Lists of dishes",
+   "text": "ارجع للمطبخ"
+  },
+  {
+   "screen": "People",
+   "text": "لفرد واحد"
+  },
+  {
+   "screen": "People",
+   "text": "لفردين"
+  },
+  {
+   "screen": "People",
+   "text": "لـ{…} أفراد"
+  },
+  {
+   "screen": "People",
+   "text": "فرد واحد"
+  },
+  {
+   "screen": "People",
+   "text": "فردين"
+  },
+  {
+   "screen": "People",
+   "text": "{…} أفراد"
+  },
+  {
+   "screen": "Prices",
+   "text": "{…} جنيه"
+  },
+  {
+   "screen": "Shopping list",
+   "text": "محتاجين نشتري عشان {…}: {…}"
+  },
+  {
+   "screen": "Shared recipe",
+   "text": "{…} ({…}) المقادير: {…} الطريقة: {…} من تطبيق ناكل ايه بكرا"
+  },
+  {
+   "screen": "Dish page",
+   "text": "قبلها بوقت"
+  },
+  {
+   "screen": "Dish page",
+   "text": "هتحتاج"
+  },
+  {
+   "screen": "Dish page",
+   "text": "عندك"
+  },
+  {
+   "screen": "Dish page",
+   "text": "عندك بديل"
+  },
+  {
+   "screen": "Dish page",
+   "text": "مش عندك"
+  },
+  {
+   "screen": "Dish page",
+   "text": "لو موجود"
+  },
+  {
+   "screen": "Dish page",
+   "text": "اشتريها أونلاين"
+  },
+  {
+   "screen": "Dish page",
+   "text": "المقادير"
+  },
+  {
+   "screen": "Dish page",
+   "text": "الطريقة"
+  },
+  {
+   "screen": "Dish page",
+   "text": "ناقصك"
+  },
+  {
+   "screen": "Dish page",
+   "text": "نصيحة"
+  },
+  {
+   "screen": "Dish page",
+   "text": "لو حصلت مشكلة"
+  },
+  {
+   "screen": "Dish page",
+   "text": "رجوع"
+  },
+  {
+   "screen": "Dish page",
+   "text": "الوقت"
+  },
+  {
+   "screen": "Dish page",
+   "text": "الصعوبة"
+  },
+  {
+   "screen": "Dish page",
+   "text": "أفراد"
+  },
+  {
+   "screen": "Dish page",
+   "text": "التكلفة تقريبًا"
+  },
+  {
+   "screen": "Dish page",
+   "text": "هتطبخ لكام فرد؟"
+  },
+  {
+   "screen": "Dish page",
+   "text": "هتحتاج إيه"
+  },
+  {
+   "screen": "Dish page",
+   "text": "الملح والزيت والسكر والفلفل الاسود والكمون محسوبين موجودين. الأسعار تقريبية، {…}."
+  },
+  {
+   "screen": "Dish page",
+   "text": "الطريقة خطوة بخطوة"
+  },
+  {
+   "screen": "Dish page",
+   "text": "اطبخ معايا خطوة بخطوة، بعداد وقت"
+  },
+  {
+   "screen": "Dish page",
+   "text": "يلا نطبخ خطوة بخطوة"
+  },
+  {
+   "screen": "Dish page",
+   "text": "احفظ في المفضلة"
+  },
+  {
+   "screen": "Dish page",
+   "text": "أو"
+  },
+  {
+   "screen": "Dish page",
+   "text": "ناقصك تشتري"
+  },
+  {
+   "screen": "Dish page",
+   "text": "انسخ القايمة"
+  },
+  {
+   "screen": "Dish page",
+   "text": "كل زرار بيفتح {…} على الحاجة دي: اختار المنتج ودوس + عشان يدخل السلة."
+  },
+  {
+   "screen": "Dish page",
+   "text": "اشتري من كارفور"
+  },
+  {
+   "screen": "Dish page",
+   "text": "ابعت القايمة واتساب"
+  },
+  {
+   "screen": "Dish page",
+   "text": "خلي بالك"
+  },
+  {
+   "screen": "Dish page",
+   "text": "ابعت الوصفة لحد على واتساب"
+  },
+  {
+   "screen": "Cooking",
+   "text": "المقادير في الخطوة دي"
+  },
+  {
+   "screen": "Cooking, get ready",
+   "text": "جهّز قبل ما تبدأ"
+  },
+  {
+   "screen": "Cooking, get ready",
+   "text": "المقادير {…}: علّم على اللي جهزته"
+  },
+  {
+   "screen": "Cooking, get ready",
+   "text": "كله جاهز، يلا نبدأ"
+  },
+  {
+   "screen": "Cooking, get ready",
+   "text": "قبلها بوقت"
+  },
+  {
+   "screen": "Cooking, get ready",
+   "text": "الأدوات"
+  },
+  {
+   "screen": "Cooking",
+   "text": "عداد الوقت للخطوة دي"
+  },
+  {
+   "screen": "Cooking",
+   "text": "ابدأ {…}{…}"
+  },
+  {
+   "screen": "Cooking",
+   "text": "من {…} خطوات"
+  },
+  {
+   "screen": "Cooking",
+   "text": "كل المقادير"
+  },
+  {
+   "screen": "Cooking",
+   "text": "السابقة"
+  },
+  {
+   "screen": "Cooking",
+   "text": "خلي بالك"
+  },
+  {
+   "screen": "Cooking",
+   "text": "اسمع الخطوة"
+  },
+  {
+   "screen": "Cooking",
+   "text": "حصلت مشكلة؟"
+  },
+  {
+   "screen": "Cooking",
+   "text": "خلصت"
+  },
+  {
+   "screen": "Cooking",
+   "text": "الخطوة الجاية"
+  },
+  {
+   "screen": "Finish screen",
+   "text": "بالهنا والشفا"
+  },
+  {
+   "screen": "Finish screen",
+   "text": "{…} جاهزة، وعلى إيدك كمان."
+  },
+  {
+   "screen": "Finish screen",
+   "text": "يلا نطبخ حاجة تانية"
+  },
+  {
+   "screen": "Finish screen",
+   "text": "محفوظة في المفضلة"
+  },
+  {
+   "screen": "Finish screen",
+   "text": "احفظها في المفضلة"
+  },
+  {
+   "screen": "Finish screen",
+   "text": "عملت {…} النهاردة من تطبيق ناكل ايه بكرا"
+  },
+  {
+   "screen": "Finish screen",
+   "text": "قول لحد على واتساب"
+  },
+  {
+   "screen": "Timers",
+   "text": "الوقت خلص"
+  },
+  {
+   "screen": "Timers",
+   "text": "كمّل الخطوة وبعدين دوس تمام"
+  },
+  {
+   "screen": "Timers",
+   "text": "تمام"
+  },
+  {
+   "screen": "Timers",
+   "text": "العداد شغال، تقدر تكمل وهو شغال، وهنفكرك لما يخلص"
+  },
+  {
+   "screen": "Timers",
+   "text": "وقف العداد"
+  },
+  {
+   "screen": "Timers",
+   "text": "الخطوة {…}: {…}"
+  },
+  {
+   "screen": "Timers",
+   "text": "{…}: الخطوة {…}"
+  },
+  {
+   "screen": "Timers",
+   "text": "الوقت خلص: {…}"
+  },
+  {
+   "screen": "Timers",
+   "text": "خلص الوقت"
+  },
+  {
+   "screen": "Timers",
+   "text": "ارجع للعداد"
+  },
+  {
+   "screen": "Short messages",
+   "text": "اتضافت {…}"
+  },
+  {
+   "screen": "Short messages",
+   "text": "اتمسح اختيارك"
+  },
+  {
+   "screen": "Short messages",
+   "text": "اتحفظت في المفضلة"
+  },
+  {
+   "screen": "Short messages",
+   "text": "اتشالت من المفضلة"
+  },
+  {
+   "screen": "Short messages",
+   "text": "لسه فيه عداد شغال ({…}). متأكد إن الأكل خلص؟"
+  },
+  {
+   "screen": "Short messages",
+   "text": "أيوة خلص"
+  },
+  {
+   "screen": "Short messages",
+   "text": "لسه"
+  },
+  {
+   "screen": "Short messages",
+   "text": "العداد لسه شغال ({…}). تقدر تكمل والعداد شغال، وهنفكرك لما يخلص."
+  },
+  {
+   "screen": "Short messages",
+   "text": "كمّل"
+  },
+  {
+   "screen": "Short messages",
+   "text": "استنى هنا"
+  },
+  {
+   "screen": "Short messages",
+   "text": "اتنسخت القايمة"
+  },
+  {
+   "screen": "Short messages",
+   "text": "مقدرناش ننسخ، استعمل زرار الواتساب"
+  },
+  {
+   "screen": "Short messages",
+   "text": "كل المقادير {…}"
+  },
+  {
+   "screen": "Short messages",
+   "text": "لو حصلت مشكلة"
+  },
+  {
+   "screen": "Short messages",
+   "text": "محتاجين إنترنت أول مرة"
+  },
+  {
+   "screen": "Short messages",
+   "text": "اتأكد إن النت شغال وجرب تاني."
+  },
+  {
+   "screen": "Short messages",
+   "text": "جرب تاني"
+  }
+ ]
+}

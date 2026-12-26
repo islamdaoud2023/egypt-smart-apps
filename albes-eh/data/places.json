@@ -1,0 +1,22 @@
+[
+ {
+  "name": "شغل",
+  "meaning": "work",
+  "photo": "albes-eh_occasion_work.webp"
+ },
+ {
+  "name": "خروجة",
+  "meaning": "outing",
+  "photo": "albes-eh_occasion_out.webp"
+ },
+ {
+  "name": "مناسبة",
+  "meaning": "event",
+  "photo": "albes-eh_occasion_event.webp"
+ },
+ {
+  "name": "البيت",
+  "meaning": "home",
+  "photo": "albes-eh_occasion_home.webp"
+ }
+]

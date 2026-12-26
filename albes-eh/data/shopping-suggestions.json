@@ -1,0 +1,233 @@
+{
+ "note": "q is the search text sent to the store. Prices were seen in December 2026 and are known for two items only.",
+ "stores": [
+  {
+   "name": "جوميا",
+   "url": "https://www.jumia.com.eg/ar/catalog/?q="
+  },
+  {
+   "name": "نون",
+   "url": "https://www.noon.com/egypt-ar/search/?q="
+  }
+ ],
+ "women": [
+  {
+   "type": "top",
+   "colour_ar": "أبيض",
+   "hex": "#f4f4f1",
+   "label": "بلوزة بيضا",
+   "search": "بلوزة حريمي بيضاء",
+   "price": null,
+   "photo": "albes-eh_s_top_women_f4f4f1.webp"
+  },
+  {
+   "type": "top",
+   "colour_ar": "بيج",
+   "hex": "#d8c6a6",
+   "label": "بلوزة بيج",
+   "search": "بلوزة حريمي بيج",
+   "price": null,
+   "photo": "albes-eh_s_top_women_d8c6a6.webp"
+  },
+  {
+   "type": "bottom",
+   "colour_ar": "جينز",
+   "hex": "#4b6b91",
+   "label": "جيبة جينز",
+   "search": "جيبة جينز حريمي طويلة",
+   "price": null,
+   "photo": "albes-eh_s_bottom_women_4b6b91.webp"
+  },
+  {
+   "type": "bottom",
+   "colour_ar": "أسود",
+   "hex": "#1c1c1e",
+   "label": "جيبة سودا طويلة",
+   "search": "جيبة حريمي سوداء طويلة",
+   "price": null,
+   "photo": "albes-eh_s_bottom_women_1c1c1e.webp"
+  },
+  {
+   "type": "dress",
+   "colour_ar": "كحلي",
+   "hex": "#1f2a46",
+   "label": "فستان كحلي طويل",
+   "search": "فستان حريمي طويل كحلي",
+   "price": null,
+   "photo": "albes-eh_s_dress_1f2a46.webp"
+  },
+  {
+   "type": "layer",
+   "colour_ar": "بيج",
+   "hex": "#d8c6a6",
+   "label": "كارديجان بيج",
+   "search": "كارديجان حريمي بيج",
+   "price": null,
+   "photo": "albes-eh_type_layer_women.webp"
+  },
+  {
+   "type": "hijab",
+   "colour_ar": "بيج",
+   "hex": "#d8c6a6",
+   "label": "طرحة بيج",
+   "search": "طرحة بيج",
+   "price": null,
+   "photo": "albes-eh_type_hijab.webp"
+  },
+  {
+   "type": "hijab",
+   "colour_ar": "أسود",
+   "hex": "#1c1c1e",
+   "label": "طرحة سودا",
+   "search": "طرحة سوداء",
+   "price": null,
+   "photo": "albes-eh_s_hijab_1c1c1e.webp"
+  },
+  {
+   "type": "shoes",
+   "colour_ar": "بيج",
+   "hex": "#d8c6a6",
+   "label": "جزمة بيج",
+   "search": "حذاء حريمي بيج",
+   "price": null,
+   "photo": "albes-eh_type_shoes_women.webp"
+  },
+  {
+   "type": "shoes",
+   "colour_ar": "أسود",
+   "hex": "#1c1c1e",
+   "label": "جزمة سودا",
+   "search": "حذاء حريمي اسود",
+   "price": null,
+   "photo": "albes-eh_s_shoes_women_1c1c1e.webp"
+  },
+  {
+   "type": "bag",
+   "colour_ar": "أسود",
+   "hex": "#1c1c1e",
+   "label": "شنطة سودا",
+   "search": "شنطة حريمي سوداء",
+   "price": null,
+   "photo": "albes-eh_s_bag_1c1c1e.webp"
+  },
+  {
+   "type": "necklace",
+   "colour_ar": "دهبي",
+   "hex": "#d4af37",
+   "label": "سلسلة دهبي",
+   "search": "سلسلة حريمي ذهبي",
+   "price": null,
+   "photo": "albes-eh_s_necklace_d4af37.webp"
+  },
+  {
+   "type": "watch",
+   "colour_ar": "دهبي",
+   "hex": "#d4af37",
+   "label": "ساعة دهبي",
+   "search": "ساعة حريمي ذهبي",
+   "price": null,
+   "photo": "albes-eh_s_watch_d4af37.webp"
+  }
+ ],
+ "men": [
+  {
+   "type": "top",
+   "colour_ar": "أبيض",
+   "hex": "#f4f4f1",
+   "label": "قميص أبيض",
+   "search": "قميص رجالي ابيض",
+   "price": "من حوالي ٢٣٠ لـ ٥٠٠ جنيه على جوميا",
+   "photo": "albes-eh_type_top_men.webp"
+  },
+  {
+   "type": "top",
+   "colour_ar": "كحلي",
+   "hex": "#1f2a46",
+   "label": "تيشيرت كحلي",
+   "search": "تيشيرت رجالي كحلي",
+   "price": null,
+   "photo": "albes-eh_s_top_men_1f2a46.webp"
+  },
+  {
+   "type": "bottom",
+   "colour_ar": "كحلي",
+   "hex": "#1f2a46",
+   "label": "بنطلون كحلي",
+   "search": "بنطلون رجالي كحلي",
+   "price": "من حوالي ٥٥٠ لـ ٨٠٠ جنيه على نون",
+   "photo": "albes-eh_s_bottom_men_1f2a46.webp"
+  },
+  {
+   "type": "bottom",
+   "colour_ar": "جينز",
+   "hex": "#4b6b91",
+   "label": "بنطلون جينز",
+   "search": "بنطلون جينز رجالي",
+   "price": null,
+   "photo": "albes-eh_s_bottom_men_4b6b91.webp"
+  },
+  {
+   "type": "bottom",
+   "colour_ar": "بيج",
+   "hex": "#d8c6a6",
+   "label": "بنطلون بيج",
+   "search": "بنطلون رجالي بيج",
+   "price": null,
+   "photo": "albes-eh_s_bottom_men_d8c6a6.webp"
+  },
+  {
+   "type": "layer",
+   "colour_ar": "كحلي",
+   "hex": "#1f2a46",
+   "label": "جاكيت كحلي",
+   "search": "جاكيت رجالي كحلي",
+   "price": null,
+   "photo": "albes-eh_s_layer_men_1f2a46.webp"
+  },
+  {
+   "type": "shoes",
+   "colour_ar": "بني",
+   "hex": "#6a4a31",
+   "label": "جزمة بني",
+   "search": "حذاء رجالي بني كلاسيك",
+   "price": null,
+   "photo": "albes-eh_type_shoes_men.webp"
+  },
+  {
+   "type": "shoes",
+   "colour_ar": "أسود",
+   "hex": "#1c1c1e",
+   "label": "جزمة سودا",
+   "search": "حذاء رجالي اسود كلاسيك",
+   "price": null,
+   "photo": "albes-eh_s_shoes_men_1c1c1e.webp"
+  },
+  {
+   "type": "watch",
+   "colour_ar": "بني",
+   "hex": "#6a4a31",
+   "label": "ساعة جلد بني",
+   "search": "ساعة رجالي جلد بني",
+   "price": null,
+   "photo": "albes-eh_s_watch_6a4a31.webp"
+  },
+  {
+   "type": "belt",
+   "colour_ar": "بني",
+   "hex": "#6a4a31",
+   "label": "حزام جلد بني",
+   "search": "حزام رجالي جلد بني",
+   "price": null,
+   "photo": "albes-eh_s_belt_6a4a31.webp"
+  },
+  {
+   "type": "glasses",
+   "colour_ar": "أسود",
+   "hex": "#1c1c1e",
+   "label": "نضارة شمس سودا",
+   "search": "نظارة شمس رجالي سوداء",
+   "price": null,
+   "photo": "albes-eh_s_glasses_1c1c1e.webp"
+  }
+ ]
+}

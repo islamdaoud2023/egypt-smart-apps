@@ -1,0 +1,34 @@
+{
+ "version": "15",
+ "banner": "",
+ "logo": "img/albes-eh_logo.webp",
+ "img": "img/",
+ "occasions": [
+  "شغل",
+  "خروجة",
+  "مناسبة",
+  "البيت"
+ ],
+ "features": {
+  "occasions": true,
+  "weather": true,
+  "saved": true,
+  "wornMemory": true,
+  "demo": true,
+  "hijab": true,
+  "bigText": true,
+  "shop": true,
+  "history": true,
+  "realWeather": true
+ },
+ "stores": [
+  {
+   "name": "جوميا",
+   "url": "https://www.jumia.com.eg/ar/catalog/?q="
+  },
+  {
+   "name": "نون",
+   "url": "https://www.noon.com/egypt-ar/search/?q="
+  }
+ ]
+}

@@ -1,20 +1,55 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>لوحة التحكم السحابية — منصة تطبيقاتي المصرية</title>
-  <meta name="description" content="تحكم في مميزات وأقسام وأسعار السفر ووصفات التطبيقات الثلاثة وانشر التحديثات مباشرة لكل الهواتف بدون إعادة تثبيت APK.">
-  <meta name="theme-color" content="#1F5C66">
-  <link rel="stylesheet" href="../assets/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>إدارة التطبيقات — البس ايه · عايز اسافر · ناكل ايه بكرا</title>
+  <meta name="theme-color" content="#1B2A36">
+  <link rel="icon" href="../ayez-asafer/icons/favicon-64.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
 </head>
-<body data-theme="admin">
-  <div id="studio-bar-mount"></div>
-  <main class="app-shell wide" id="app-root">
-    <div class="card" style="text-align:center;padding:42px 20px;">جاري تحميل لوحة التحكم...</div>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div>
+        <h1>لوحة إدارة التطبيقات</h1>
+        <p class="subtitle">جرّب أي تعديل على جهازك الأول، وبعدها انشره مباشرة لكل المستخدمين من غير إعادة تثبيت.</p>
+      </div>
+      <div class="topbar-links">
+        <a class="btn btn-ghost" href="../">الصفحة الرئيسية</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="publish-bar" aria-label="إعدادات النشر المباشر">
+      <div class="publish-info">
+        <strong id="connection-status">وضع المعاينة على هذا الجهاز</strong>
+        <span class="hint">التعديلات المحلية بتظهر فورًا في التطبيقات على نفس المتصفح. عشان التعديل يوصل لكل الهواتف، أضف مفتاح النشر الخاص بالحساب (بيتحفظ في متصفحك بس).</span>
+      </div>
+      <div class="publish-actions">
+        <input id="gh-token" type="password" dir="ltr" placeholder="github_pat_..." aria-label="مفتاح النشر">
+        <button id="save-token-btn" class="btn btn-secondary" type="button">حفظ المفتاح</button>
+        <button id="clear-token-btn" class="btn btn-ghost" type="button" hidden>مسح المفتاح</button>
+      </div>
+    </section>
+
+    <div class="tabs" role="tablist" aria-label="اختيار التطبيق">
+      <button class="tab active" type="button" role="tab" aria-selected="true" data-app="albes-eh">البس ايه</button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-app="ayez-asafer">عايز اسافر</button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-app="nakol-eh-bokra">ناكل ايه بكرا</button>
+    </div>
+
+    <div id="status-toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <section id="panel-root" class="panel" aria-live="polite">
+      <p class="loading">جاري تحميل إعدادات التطبيق...</p>
+    </section>
   </main>
-  <script src="../assets/cloud.js"></script>
-  <script src="../assets/icons.js"></script>
-  <script src="../assets/admin.js"></script>
+
+  <script src="admin.js"></script>
 </body>
 </html>

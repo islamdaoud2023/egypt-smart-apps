@@ -1,0 +1,721 @@
+{
+ "note": "{…} marks a value filled in by the app, such as a number or a name. Counting phrases change with the number.",
+ "rows": [
+  {
+   "screen": "Header",
+   "text": "كبّر الكلام"
+  },
+  {
+   "screen": "Loading",
+   "text": "ثانية واحدة..."
+  },
+  {
+   "screen": "Visa types",
+   "text": "من غير فيزا"
+  },
+  {
+   "screen": "Visa types",
+   "text": "فيزا أونلاين"
+  },
+  {
+   "screen": "Visa types",
+   "text": "فيزا في المطار"
+  },
+  {
+   "screen": "Visa types",
+   "text": "حسب الفيزا اللي معاك"
+  },
+  {
+   "screen": "Visa types",
+   "text": "فيزا من السفارة"
+  },
+  {
+   "screen": "Visa types",
+   "text": "محتاج حد يقدّم لك"
+  },
+  {
+   "screen": "Steps",
+   "text": "أونلاين"
+  },
+  {
+   "screen": "Steps",
+   "text": "بنفسك"
+  },
+  {
+   "screen": "Steps",
+   "text": "في المطار"
+  },
+  {
+   "screen": "Home, filters",
+   "text": "كل البلاد"
+  },
+  {
+   "screen": "Home, filters",
+   "text": "من غير فيزا"
+  },
+  {
+   "screen": "Home, filters",
+   "text": "فيزا أونلاين"
+  },
+  {
+   "screen": "Home, filters",
+   "text": "حسب فيزتك"
+  },
+  {
+   "screen": "Home, filters",
+   "text": "من السفارة"
+  },
+  {
+   "screen": "Months",
+   "text": "يناير"
+  },
+  {
+   "screen": "Months",
+   "text": "فبراير"
+  },
+  {
+   "screen": "Months",
+   "text": "مارس"
+  },
+  {
+   "screen": "Months",
+   "text": "أبريل"
+  },
+  {
+   "screen": "Months",
+   "text": "مايو"
+  },
+  {
+   "screen": "Months",
+   "text": "يونيو"
+  },
+  {
+   "screen": "Months",
+   "text": "يوليو"
+  },
+  {
+   "screen": "Months",
+   "text": "أغسطس"
+  },
+  {
+   "screen": "Months",
+   "text": "سبتمبر"
+  },
+  {
+   "screen": "Months",
+   "text": "أكتوبر"
+  },
+  {
+   "screen": "Months",
+   "text": "نوفمبر"
+  },
+  {
+   "screen": "Months",
+   "text": "ديسمبر"
+  },
+  {
+   "screen": "Buttons",
+   "text": "افتح"
+  },
+  {
+   "screen": "No internet",
+   "text": "مفيش نت دلوقتي. اتأكد إن النت شغال وجرّب تاني."
+  },
+  {
+   "screen": "No internet",
+   "text": "جرّب تاني"
+  },
+  {
+   "screen": "Home",
+   "text": "رايح فين؟"
+  },
+  {
+   "screen": "Home",
+   "text": "اختار البلد، وهنمشي معاك خطوة بخطوة"
+  },
+  {
+   "screen": "Home",
+   "text": "كل المعلومات من المواقع الرسمية للدول وسفاراتها."
+  },
+  {
+   "screen": "Home",
+   "text": "آخر مراجعة: {…}"
+  },
+  {
+   "screen": "Home",
+   "text": "عايز اسافر"
+  },
+  {
+   "screen": "Home",
+   "text": "دوّر على بلد: دبي، تركيا، Paris..."
+  },
+  {
+   "screen": "Home",
+   "text": "دوّر على بلد"
+  },
+  {
+   "screen": "Home",
+   "text": "امسح البحث"
+  },
+  {
+   "screen": "Home",
+   "text": "كمّل تجهيز ورق {…}"
+  },
+  {
+   "screen": "Home",
+   "text": "جهزت {…} من {…}"
+  },
+  {
+   "screen": "Home",
+   "text": "فلتر"
+  },
+  {
+   "screen": "Home, search",
+   "text": "مش لاقيين \"{…}\" لسه. جرّب اسم تاني، أو شوف كل البلاد."
+  },
+  {
+   "screen": "Home, search",
+   "text": "شوف كل البلاد"
+  },
+  {
+   "screen": "Home, search",
+   "text": "{…} بلد"
+  },
+  {
+   "screen": "Home, search",
+   "text": "{…} من {…}"
+  },
+  {
+   "screen": "Not confirmed yet",
+   "text": "لسه بنتأكد منها. اسأل الموقع الرسمي."
+  },
+  {
+   "screen": "Flights",
+   "text": "ذهاب بس"
+  },
+  {
+   "screen": "Flights",
+   "text": "ذهاب وعودة"
+  },
+  {
+   "screen": "Flights",
+   "text": "{…}{…} ج.م"
+  },
+  {
+   "screen": "Flights",
+   "text": "حوالي"
+  },
+  {
+   "screen": "Flights",
+   "text": "السعر بيظهر لما تفتح الموقع"
+  },
+  {
+   "screen": "Hotel",
+   "text": "اقتصادي"
+  },
+  {
+   "screen": "Hotel",
+   "text": "متوسط"
+  },
+  {
+   "screen": "Hotel",
+   "text": "فاخر"
+  },
+  {
+   "screen": "Hotel",
+   "text": "حوالي {…} ج.م"
+  },
+  {
+   "screen": "Hotel",
+   "text": "من الأرخص للأغلى"
+  },
+  {
+   "screen": "Hotel",
+   "text": "الأسعار هنا بتتغير جامد حسب الموسم"
+  },
+  {
+   "screen": "Hotel",
+   "text": "المصدر: {…}، اتراجع يوم {…}."
+  },
+  {
+   "screen": "Hotel",
+   "text": "فنادق {…} في"
+  },
+  {
+   "screen": "Hotel",
+   "text": "متوسط سعر الليلة لأوضة لفردين:"
+  },
+  {
+   "screen": "Hotel",
+   "text": "أسعار {…} ({…})"
+  },
+  {
+   "screen": "Hotel",
+   "text": "مدينة تانية"
+  },
+  {
+   "screen": "Hotel",
+   "text": "مدن تانية"
+  },
+  {
+   "screen": "Visa",
+   "text": "فيزا"
+  },
+  {
+   "screen": "Visa",
+   "text": "اختار نوع الفيزا"
+  },
+  {
+   "screen": "Visa",
+   "text": "{…}، اختار اللي يناسبك:"
+  },
+  {
+   "screen": "Visa",
+   "text": "اختيارين"
+  },
+  {
+   "screen": "Visa",
+   "text": "اختيارات"
+  },
+  {
+   "screen": "Visa",
+   "text": "الرسوم لسه بنتأكد منها"
+  },
+  {
+   "screen": "Visa",
+   "text": "مين يقدر"
+  },
+  {
+   "screen": "Visa",
+   "text": "بتطلع في"
+  },
+  {
+   "screen": "Visa",
+   "text": "{…} ({…} خطوات)"
+  },
+  {
+   "screen": "Visa",
+   "text": "خطوات {…}"
+  },
+  {
+   "screen": "Visa",
+   "text": "هتعمل إيه بعد ما تفتح اللينك"
+  },
+  {
+   "screen": "Visa",
+   "text": "تقعد قد إيه"
+  },
+  {
+   "screen": "Visa",
+   "text": "الدخول"
+  },
+  {
+   "screen": "Visa",
+   "text": "الرسوم"
+  },
+  {
+   "screen": "Visa",
+   "text": "لسه بنتأكد منها"
+  },
+  {
+   "screen": "Visa",
+   "text": "هتعمل إيه بعد ما تفتح اللينك ({…} خطوات)"
+  },
+  {
+   "screen": "Visa",
+   "text": "هتعمل إيه في الصفحة دي"
+  },
+  {
+   "screen": "Visa prices",
+   "text": "الرسوم بتتحدد وقت التقديم"
+  },
+  {
+   "screen": "Visa prices",
+   "text": "من"
+  },
+  {
+   "screen": "Visa prices",
+   "text": "من حوالي {…} جنيه"
+  },
+  {
+   "screen": "Visa prices",
+   "text": "حوالي {…} جنيه"
+  },
+  {
+   "screen": "Visa prices",
+   "text": "{…}{…} جنيه"
+  },
+  {
+   "screen": "Visa prices",
+   "text": "ببلاش"
+  },
+  {
+   "screen": "Visa prices",
+   "text": "الرسوم لسه بنتأكد منها"
+  },
+  {
+   "screen": "Country page",
+   "text": "كل المطارات"
+  },
+  {
+   "screen": "Country page",
+   "text": "الخطوات"
+  },
+  {
+   "screen": "Country page",
+   "text": "الفيزا"
+  },
+  {
+   "screen": "Country page",
+   "text": "الطيارة"
+  },
+  {
+   "screen": "Country page",
+   "text": "الفندق"
+  },
+  {
+   "screen": "Country page",
+   "text": "الورق"
+  },
+  {
+   "screen": "Country page",
+   "text": "من مصر"
+  },
+  {
+   "screen": "Country page",
+   "text": "أقسام الصفحة"
+  },
+  {
+   "screen": "Country page",
+   "text": "رجوع لكل البلاد"
+  },
+  {
+   "screen": "Country page",
+   "text": "كل البلاد"
+  },
+  {
+   "screen": "Country page",
+   "text": "الملخص"
+  },
+  {
+   "screen": "Country page",
+   "text": "آخر مراجعة: {…}"
+  },
+  {
+   "screen": "Country page",
+   "text": "من المواقع الرسمية، بس القوانين بتتغير. اتأكد قبل ما تدفع."
+  },
+  {
+   "screen": "Country page",
+   "text": "المصادر الرسمية ({…})"
+  },
+  {
+   "screen": "Country page",
+   "text": "بتطلع في"
+  },
+  {
+   "screen": "Country page",
+   "text": "من {…} جنيه"
+  },
+  {
+   "screen": "Country page",
+   "text": "ذهاب وعودة"
+  },
+  {
+   "screen": "Country page",
+   "text": "ذهاب بس"
+  },
+  {
+   "screen": "Country page",
+   "text": "في الليلة"
+  },
+  {
+   "screen": "Country page",
+   "text": "ابدأ من هنا: اعمل إيه بالترتيب"
+  },
+  {
+   "screen": "Country page",
+   "text": "اعمل إيه بالترتيب"
+  },
+  {
+   "screen": "Country page",
+   "text": "خطوة واحدة"
+  },
+  {
+   "screen": "Country page",
+   "text": "خطوتين"
+  },
+  {
+   "screen": "Country page",
+   "text": "خطوات"
+  },
+  {
+   "screen": "Country page",
+   "text": "خطوة"
+  },
+  {
+   "screen": "Country page",
+   "text": "اختار حالتك"
+  },
+  {
+   "screen": "Country page",
+   "text": "إنت أنهي واحد فيهم؟"
+  },
+  {
+   "screen": "Country page",
+   "text": "الفيزا وأسعارها"
+  },
+  {
+   "screen": "Country page",
+   "text": "نوع واحد"
+  },
+  {
+   "screen": "Country page",
+   "text": "نوعين"
+  },
+  {
+   "screen": "Country page",
+   "text": "أنواع"
+  },
+  {
+   "screen": "Country page",
+   "text": "نوع"
+  },
+  {
+   "screen": "Country page",
+   "text": "من"
+  },
+  {
+   "screen": "Country page",
+   "text": "اختيار واحد"
+  },
+  {
+   "screen": "Country page",
+   "text": "اختيارين"
+  },
+  {
+   "screen": "Country page",
+   "text": "اختيارات"
+  },
+  {
+   "screen": "Country page",
+   "text": "اختيار"
+  },
+  {
+   "screen": "Country page",
+   "text": "تذاكر الطيارة"
+  },
+  {
+   "screen": "Country page",
+   "text": "شركة واحدة"
+  },
+  {
+   "screen": "Country page",
+   "text": "شركتين"
+  },
+  {
+   "screen": "Country page",
+   "text": "شركات"
+  },
+  {
+   "screen": "Country page",
+   "text": "شركة"
+  },
+  {
+   "screen": "Country page",
+   "text": "· من {…} جنيه"
+  },
+  {
+   "screen": "Country page",
+   "text": "مسافر منين"
+  },
+  {
+   "screen": "Country page",
+   "text": "مسافر منين؟"
+  },
+  {
+   "screen": "Country page",
+   "text": "قارن كل الأسعار في يوم سفرك"
+  },
+  {
+   "screen": "Country page",
+   "text": "أسعار تقريبية اتراجعت يوم {…}. السعر الحقيقي بيظهر لما تختار ميعادك."
+  },
+  {
+   "screen": "Country page",
+   "text": "احجز"
+  },
+  {
+   "screen": "Country page",
+   "text": "اقتصادي"
+  },
+  {
+   "screen": "Country page",
+   "text": "الأرخص"
+  },
+  {
+   "screen": "Country page",
+   "text": "من {…}"
+  },
+  {
+   "screen": "Country page",
+   "text": "إلى {…}"
+  },
+  {
+   "screen": "Country page",
+   "text": "· مباشر"
+  },
+  {
+   "screen": "Country page",
+   "text": "بترانزيت"
+  },
+  {
+   "screen": "Country page",
+   "text": "من {…} جنيه في الليلة"
+  },
+  {
+   "screen": "Country page",
+   "text": "اختار حجز فيه"
+  },
+  {
+   "screen": "Country page",
+   "text": "إلغاء مجاني"
+  },
+  {
+   "screen": "Country page",
+   "text": "، أغلب السفارات بتطلب حجز فندق."
+  },
+  {
+   "screen": "Country page",
+   "text": "فنادق {…} في"
+  },
+  {
+   "screen": "Country page",
+   "text": "شقق في"
+  },
+  {
+   "screen": "Country page",
+   "text": "قارن في"
+  },
+  {
+   "screen": "Country page",
+   "text": "الورق المطلوب"
+  },
+  {
+   "screen": "Country page",
+   "text": "ورقة واحدة"
+  },
+  {
+   "screen": "Country page",
+   "text": "ورقتين"
+  },
+  {
+   "screen": "Country page",
+   "text": "ورقات"
+  },
+  {
+   "screen": "Country page",
+   "text": "ورقة"
+  },
+  {
+   "screen": "Country page",
+   "text": "علّم على كل ورقة تجهزها، والتطبيق هيفتكر علاماتك."
+  },
+  {
+   "screen": "Country page",
+   "text": "موافقات لازم تاخدها"
+  },
+  {
+   "screen": "Country page",
+   "text": "ورق بتطلعه من مصر"
+  },
+  {
+   "screen": "Country page",
+   "text": "حاجة واحدة"
+  },
+  {
+   "screen": "Country page",
+   "text": "حاجتين"
+  },
+  {
+   "screen": "Country page",
+   "text": "حاجات"
+  },
+  {
+   "screen": "Country page",
+   "text": "حاجة"
+  },
+  {
+   "screen": "Country page",
+   "text": "، دوس على اللي محتاجه"
+  },
+  {
+   "screen": "Country page",
+   "text": "لسه بنتأكد"
+  },
+  {
+   "screen": "Country page",
+   "text": "الرسوم: {…}"
+  },
+  {
+   "screen": "Country page",
+   "text": "مهم تعرفه"
+  },
+  {
+   "screen": "Country page",
+   "text": "نصيحة واحدة"
+  },
+  {
+   "screen": "Country page",
+   "text": "نصيحتين"
+  },
+  {
+   "screen": "Country page",
+   "text": "نصايح"
+  },
+  {
+   "screen": "Country page",
+   "text": "نصيحة"
+  },
+  {
+   "screen": "Country page",
+   "text": "ابعت المعلومات دي على واتساب"
+  },
+  {
+   "screen": "Country page",
+   "text": "الورق كله جاهز"
+  },
+  {
+   "screen": "Country page",
+   "text": "جهزت {…} من {…}"
+  },
+  {
+   "screen": "Country page",
+   "text": "{…} · جهزت {…}"
+  },
+  {
+   "screen": "Country page",
+   "text": "شوف {…} كمان"
+  },
+  {
+   "screen": "Country page",
+   "text": "السفر لـ {…}"
+  },
+  {
+   "screen": "Country page",
+   "text": "الفيزا:"
+  },
+  {
+   "screen": "Country page",
+   "text": "أرخص طيران لقيناه:"
+  },
+  {
+   "screen": "Country page",
+   "text": "من تطبيق"
+  },
+  {
+   "screen": "Country page",
+   "text": "عايز اسافر"
+  }
+ ]
+}

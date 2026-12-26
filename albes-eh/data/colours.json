@@ -1,0 +1,253 @@
+{
+ "note": "29 named colours. \"calm\" colours match almost everything.",
+ "colours": [
+  {
+   "name_ar": "أسود",
+   "feminine_ar": "سودا",
+   "hex": "#1c1c1e",
+   "calm": true
+  },
+  {
+   "name_ar": "أبيض",
+   "feminine_ar": "بيضا",
+   "hex": "#f4f4f1",
+   "calm": true
+  },
+  {
+   "name_ar": "رمادي فاتح",
+   "feminine_ar": "رمادي فاتح",
+   "hex": "#c8c8c6",
+   "calm": true
+  },
+  {
+   "name_ar": "رمادي",
+   "feminine_ar": "رمادي",
+   "hex": "#8b8b8b",
+   "calm": true
+  },
+  {
+   "name_ar": "رمادي غامق",
+   "feminine_ar": "رمادي غامق",
+   "hex": "#48484c",
+   "calm": true
+  },
+  {
+   "name_ar": "بيج",
+   "feminine_ar": "بيج",
+   "hex": "#d8c6a6",
+   "calm": true
+  },
+  {
+   "name_ar": "كريمي",
+   "feminine_ar": "كريمي",
+   "hex": "#efe5cf",
+   "calm": true
+  },
+  {
+   "name_ar": "جملي",
+   "feminine_ar": "جملي",
+   "hex": "#b4884e",
+   "calm": true
+  },
+  {
+   "name_ar": "بني",
+   "feminine_ar": "بني",
+   "hex": "#6a4a31",
+   "calm": true
+  },
+  {
+   "name_ar": "كحلي",
+   "feminine_ar": "كحلي",
+   "hex": "#1f2a46",
+   "calm": true
+  },
+  {
+   "name_ar": "جينز",
+   "feminine_ar": "جينز",
+   "hex": "#4b6b91",
+   "calm": true
+  },
+  {
+   "name_ar": "زيتي",
+   "feminine_ar": "زيتي",
+   "hex": "#5e6634",
+   "calm": false
+  },
+  {
+   "name_ar": "لبني",
+   "feminine_ar": "لبني",
+   "hex": "#a9c8e6",
+   "calm": false
+  },
+  {
+   "name_ar": "أزرق",
+   "feminine_ar": "زرقا",
+   "hex": "#2f5fb3",
+   "calm": false
+  },
+  {
+   "name_ar": "تركواز",
+   "feminine_ar": "تركواز",
+   "hex": "#2aa59f",
+   "calm": false
+  },
+  {
+   "name_ar": "بترولي",
+   "feminine_ar": "بترولي",
+   "hex": "#1f5660",
+   "calm": false
+  },
+  {
+   "name_ar": "أخضر",
+   "feminine_ar": "خضرا",
+   "hex": "#2f8a57",
+   "calm": false
+  },
+  {
+   "name_ar": "نعناعي",
+   "feminine_ar": "نعناعي",
+   "hex": "#a7dbc3",
+   "calm": false
+  },
+  {
+   "name_ar": "أصفر",
+   "feminine_ar": "صفرا",
+   "hex": "#f1cb3c",
+   "calm": false
+  },
+  {
+   "name_ar": "خردلي",
+   "feminine_ar": "خردلي",
+   "hex": "#c8992e",
+   "calm": false
+  },
+  {
+   "name_ar": "برتقالي",
+   "feminine_ar": "برتقالي",
+   "hex": "#e47a33",
+   "calm": false
+  },
+  {
+   "name_ar": "أحمر",
+   "feminine_ar": "حمرا",
+   "hex": "#c7312f",
+   "calm": false
+  },
+  {
+   "name_ar": "نبيتي",
+   "feminine_ar": "نبيتي",
+   "hex": "#6d1f2c",
+   "calm": false
+  },
+  {
+   "name_ar": "وردي",
+   "feminine_ar": "وردي",
+   "hex": "#f1a6b7",
+   "calm": false
+  },
+  {
+   "name_ar": "فوشيا",
+   "feminine_ar": "فوشيا",
+   "hex": "#c7327a",
+   "calm": false
+  },
+  {
+   "name_ar": "موف",
+   "feminine_ar": "موف",
+   "hex": "#9a7bb5",
+   "calm": false
+  },
+  {
+   "name_ar": "بنفسجي",
+   "feminine_ar": "بنفسجي",
+   "hex": "#5b2c83",
+   "calm": false
+  },
+  {
+   "name_ar": "باذنجاني",
+   "feminine_ar": "باذنجاني",
+   "hex": "#4a2341",
+   "calm": false
+  },
+  {
+   "name_ar": "دهبي",
+   "feminine_ar": "دهبي",
+   "hex": "#d4af37",
+   "calm": false
+  }
+ ],
+ "bonus_pairs": [
+  [
+   "كحلي",
+   "بيج"
+  ],
+  [
+   "كحلي",
+   "أبيض"
+  ],
+  [
+   "جينز",
+   "أبيض"
+  ],
+  [
+   "زيتي",
+   "بيج"
+  ],
+  [
+   "نبيتي",
+   "رمادي"
+  ],
+  [
+   "جملي",
+   "أسود"
+  ],
+  [
+   "أسود",
+   "أبيض"
+  ],
+  [
+   "لبني",
+   "كحلي"
+  ],
+  [
+   "لبني",
+   "بيج"
+  ],
+  [
+   "كحلي",
+   "جملي"
+  ],
+  [
+   "زيتي",
+   "كريمي"
+  ],
+  [
+   "وردي",
+   "رمادي"
+  ],
+  [
+   "خردلي",
+   "جينز"
+  ],
+  [
+   "أبيض",
+   "بيج"
+  ],
+  [
+   "بترولي",
+   "كريمي"
+  ],
+  [
+   "نبيتي",
+   "بيج"
+  ],
+  [
+   "أخضر",
+   "بيج"
+  ],
+  [
+   "بني",
+   "كريمي"
+  ]
+ ]
+}

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>البس ايه</title>
+<meta name="theme-color" content="#3B1E3A">
+<link rel="icon" href="icons/favicon-64.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="manifest" href="manifest.json">
+<style>
+  html,body{margin:0;height:100%;background:#3B1E3A}
+  .l{position:fixed;inset:0;display:grid;place-items:center}
+  .l img{width:42vmin;max-width:220px;opacity:0;animation:f .5s ease-out .1s forwards}
+  @keyframes f{to{opacity:1}}
+  @media (prefers-reduced-motion:reduce){.l img{animation:none;opacity:1}}
+</style>
+</head>
+<body>
+<div class="l"><img src="img/albes-eh_logo.webp" alt="البس ايه"></div>
+<script>
+/* Stable entry point. The Android app and home-screen icon always open this address.
+   It reads versions.json from the cloud and opens the current version folder,
+   so a new version (or a rollback) goes live without reinstalling anything. */
+(function () {
+  var KEY = 'albes-eh:version';
+  var OVR = 'albes-eh:admin_override:versions.json';
+  var rest = location.search + location.hash;
+  function go(v) { location.replace(v + '/' + rest); }
+  try {
+    var ov = localStorage.getItem(OVR);
+    if (ov) {
+      var oj = JSON.parse(ov);
+      if (oj && oj.current) { go(oj.current); return; }
+    }
+  } catch (e) {}
+  var done = false;
+  var timer = setTimeout(function () { if (!done) { done = true; go(localStorage.getItem(KEY) || 'v1'); } }, 3500);
+  fetch('versions.json?t=' + Date.now(), { cache: 'no-store' })
+    .then(function (r) { if (!r.ok) throw 0; return r.json(); })
+    .then(function (j) {
+      if (done) return; done = true; clearTimeout(timer);
+      var v = (j && j.current) || 'v1';
+      try { localStorage.setItem(KEY, v); } catch (e) {}
+      go(v);
+    })
+    .catch(function () { if (done) return; done = true; clearTimeout(timer); go(localStorage.getItem(KEY) || 'v1'); });
+})();
+</script>
+</body>
+</html>

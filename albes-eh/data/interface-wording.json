@@ -1,0 +1,1140 @@
+{
+ "note": "{…} marks a value filled in by the app, such as a number or a name. Counting phrases change with the number.",
+ "rows": [
+  {
+   "screen": "Short messages",
+   "text_for_men": "رجّعه",
+   "text_for_women": "رجّعيه"
+  },
+  {
+   "screen": "Weather",
+   "text_for_men": "برد",
+   "text_for_women": "برد"
+  },
+  {
+   "screen": "Weather",
+   "text_for_men": "معتدل",
+   "text_for_women": "معتدل"
+  },
+  {
+   "screen": "Weather",
+   "text_for_men": "حر",
+   "text_for_women": "حر"
+  },
+  {
+   "screen": "Today",
+   "text_for_men": "صباح الخير",
+   "text_for_women": "صباح الخير"
+  },
+  {
+   "screen": "Today",
+   "text_for_men": "مساء الخير",
+   "text_for_women": "مساء الخير"
+  },
+  {
+   "screen": "Match verdicts",
+   "text_for_men": "لايقين جدًا",
+   "text_for_women": "لايقين جدًا"
+  },
+  {
+   "screen": "Match verdicts",
+   "text_for_men": "لايقين",
+   "text_for_women": "لايقين"
+  },
+  {
+   "screen": "Match verdicts",
+   "text_for_men": "ينفع",
+   "text_for_women": "ينفع"
+  },
+  {
+   "screen": "Match verdicts",
+   "text_for_men": "مش أحسن اختيار",
+   "text_for_women": "مش أحسن اختيار"
+  },
+  {
+   "screen": "Reason line",
+   "text_for_men": "في البيت: مريح ومن غير جزمة.",
+   "text_for_women": "في البيت: مريح ومن غير جزمة."
+  },
+  {
+   "screen": "Reason line",
+   "text_for_men": "للشغل: ألوان هادية ومحترمة.",
+   "text_for_women": "للشغل: ألوان هادية ومحترمة."
+  },
+  {
+   "screen": "Reason line",
+   "text_for_men": "للخروجة: لبس بسيط ومريح.",
+   "text_for_women": "للخروجة: لبس بسيط ومريح."
+  },
+  {
+   "screen": "Reason line",
+   "text_for_men": "للمناسبة: فستان كامل شيك.",
+   "text_for_women": "للمناسبة: فستان كامل شيك."
+  },
+  {
+   "screen": "Reason line",
+   "text_for_men": "للمناسبة: لون غامق بيدّي شياكة.",
+   "text_for_women": "للمناسبة: لون غامق بيدّي شياكة."
+  },
+  {
+   "screen": "Reason line",
+   "text_for_men": "الجو برد، ضفنالك جاكيت.",
+   "text_for_women": "الجو برد، ضفنالك جاكيت."
+  },
+  {
+   "screen": "Reason line",
+   "text_for_men": "الجو حر، من غير جاكيت.",
+   "text_for_women": "الجو حر، من غير جاكيت."
+  },
+  {
+   "screen": "Reason line",
+   "text_for_men": "{…} {…} لبسة كاملة لوحدها، والباقي اخترناه يمشي معاه.",
+   "text_for_women": "{…} {…} لبسة كاملة لوحدها، والباقي اخترناه يمشي معاه."
+  },
+  {
+   "screen": "Reason line",
+   "text_for_men": "{…} مع {…}: ألوان هادية تمشي مع بعض دايمًا.",
+   "text_for_women": "{…} مع {…}: ألوان هادية تمشي مع بعض دايمًا."
+  },
+  {
+   "screen": "Reason line",
+   "text_for_men": "{…} مع {…}: لون حلو جنب لون هادي، شكلهم شيك.",
+   "text_for_women": "{…} مع {…}: لون حلو جنب لون هادي، شكلهم شيك."
+  },
+  {
+   "screen": "Reason line",
+   "text_for_men": "{…} و{…} ألوان قريبة من بعض، شكلها هادي ومريح.",
+   "text_for_women": "{…} و{…} ألوان قريبة من بعض، شكلها هادي ومريح."
+  },
+  {
+   "screen": "Reason line",
+   "text_for_men": "{…} و{…} عكس بعض، بيلفتوا النظر بشياكة.",
+   "text_for_women": "{…} و{…} عكس بعض، بيلفتوا النظر بشياكة."
+  },
+  {
+   "screen": "Reason line",
+   "text_for_men": "{…} و{…} مع بعض جريئين شوية، جرّب تغيّر واحد فيهم.",
+   "text_for_women": "{…} و{…} مع بعض جريئين شوية، جرّبي تغيّري واحد فيهم."
+  },
+  {
+   "screen": "Today, tips",
+   "text_for_men": "صوّر جزمتك عشان نكمّل الطقم.",
+   "text_for_women": "صوّري جزمتك عشان نكمّل الطقم."
+  },
+  {
+   "screen": "Today, tips",
+   "text_for_men": "لو بتلبسي طرحة، صوّريها ونختارلك لونها.",
+   "text_for_women": "لو بتلبسي طرحة، صوّريها ونختارلك لونها."
+  },
+  {
+   "screen": "Today, tips",
+   "text_for_men": "الجو برد: ضيف جاكيت ونحطه في الطقم.",
+   "text_for_women": "الجو برد: ضيفي جاكيت ونحطه في الطقم."
+  },
+  {
+   "screen": "Header",
+   "text_for_men": "البس ايه",
+   "text_for_women": "البس ايه"
+  },
+  {
+   "screen": "Header",
+   "text_for_men": "رجوع لاختيار حريمي أو رجالي",
+   "text_for_women": "رجوع لاختيار حريمي أو رجالي"
+  },
+  {
+   "screen": "Header",
+   "text_for_men": "رجوع",
+   "text_for_women": "رجوع"
+  },
+  {
+   "screen": "Header",
+   "text_for_men": "الإعدادات",
+   "text_for_women": "الإعدادات"
+  },
+  {
+   "screen": "Empty wardrobe",
+   "text_for_men": "دولابك لسه فاضي",
+   "text_for_women": "دولابك لسه فاضي"
+  },
+  {
+   "screen": "Empty wardrobe",
+   "text_for_men": "صوّر ٣ قطع أو أكتر: حاجة فوق، وحاجة تحت، وجزمة.",
+   "text_for_women": "صوّري ٣ قطع أو أكتر: حاجة فوق، وحاجة تحت، وجزمة."
+  },
+  {
+   "screen": "Empty wardrobe",
+   "text_for_men": "صوّر أول قطعة",
+   "text_for_women": "صوّري أول قطعة"
+  },
+  {
+   "screen": "Empty wardrobe",
+   "text_for_men": "اخترت",
+   "text_for_women": "اخترتي"
+  },
+  {
+   "screen": "Empty wardrobe",
+   "text_for_men": "غيّر الاختيار",
+   "text_for_women": "غيّري الاختيار"
+  },
+  {
+   "screen": "Empty wardrobe",
+   "text_for_men": "جرّب بهدوم جاهزة",
+   "text_for_women": "جرّبي بهدوم جاهزة"
+  },
+  {
+   "screen": "Empty wardrobe",
+   "text_for_men": "حريمي",
+   "text_for_women": "حريمي"
+  },
+  {
+   "screen": "Empty wardrobe",
+   "text_for_men": "رجالي",
+   "text_for_women": "رجالي"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "للشغل",
+   "text_for_women": "للشغل"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "للخروجة",
+   "text_for_women": "للخروجة"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "للمناسبة",
+   "text_for_women": "للمناسبة"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "للبيت",
+   "text_for_women": "للبيت"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "النهارده",
+   "text_for_women": "النهارده"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "لبكرة",
+   "text_for_women": "لبكرة"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "متخطط",
+   "text_for_women": "متخطط"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "ده اللي خططته للنهارده",
+   "text_for_women": "ده اللي خططتيه للنهارده"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "طقمك اللي اخترته",
+   "text_for_women": "طقمك اللي اخترتيه"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "أحسن طقم",
+   "text_for_women": "أحسن طقم"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "اختيار حلو كمان",
+   "text_for_women": "اختيار حلو كمان"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "اختيار مختلف",
+   "text_for_women": "اختيار مختلف"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "{…} من {…}",
+   "text_for_women": "{…} من {…}"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "اختار طقم تاني",
+   "text_for_women": "اختاري طقم تاني"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "اختاره {…}",
+   "text_for_women": "اختاريه {…}"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "غيّره",
+   "text_for_women": "غيّريه"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "هلبسه",
+   "text_for_women": "هلبسه"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "ابعت لصحابك",
+   "text_for_women": "ابعتي لصحابك"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "إكسسوارات تكمّل الطقم",
+   "text_for_women": "إكسسوارات تكمّل الطقم"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "محفوظ",
+   "text_for_women": "محفوظ"
+  },
+  {
+   "screen": "Outfit card",
+   "text_for_men": "احفظ",
+   "text_for_women": "احفظي"
+  },
+  {
+   "screen": "Week days",
+   "text_for_men": "الأحد",
+   "text_for_women": "الأحد"
+  },
+  {
+   "screen": "Week days",
+   "text_for_men": "الاتنين",
+   "text_for_women": "الاتنين"
+  },
+  {
+   "screen": "Week days",
+   "text_for_men": "التلات",
+   "text_for_women": "التلات"
+  },
+  {
+   "screen": "Week days",
+   "text_for_men": "الأربع",
+   "text_for_women": "الأربع"
+  },
+  {
+   "screen": "Week days",
+   "text_for_men": "الخميس",
+   "text_for_women": "الخميس"
+  },
+  {
+   "screen": "Week days",
+   "text_for_men": "الجمعة",
+   "text_for_women": "الجمعة"
+  },
+  {
+   "screen": "Week days",
+   "text_for_men": "السبت",
+   "text_for_women": "السبت"
+  },
+  {
+   "screen": "Week plan",
+   "text_for_men": "النهارده",
+   "text_for_women": "النهارده"
+  },
+  {
+   "screen": "Week plan",
+   "text_for_men": "بكرة",
+   "text_for_women": "بكرة"
+  },
+  {
+   "screen": "Week plan",
+   "text_for_men": "يوم",
+   "text_for_women": "يوم"
+  },
+  {
+   "screen": "Week plan",
+   "text_for_men": "خطط لبس الأسبوع",
+   "text_for_women": "خططي لبس الأسبوع"
+  },
+  {
+   "screen": "Today",
+   "text_for_men": "رايح فين؟",
+   "text_for_women": "رايحة فين؟"
+  },
+  {
+   "screen": "Today",
+   "text_for_men": "تغيير",
+   "text_for_women": "تغيير"
+  },
+  {
+   "screen": "Today",
+   "text_for_men": "الجو:",
+   "text_for_women": "الجو:"
+  },
+  {
+   "screen": "Today",
+   "text_for_men": "حاجة فوق وحاجة تحت، أو فستان",
+   "text_for_women": "حاجة فوق وحاجة تحت، أو فستان"
+  },
+  {
+   "screen": "Today",
+   "text_for_men": "حاجة فوق وحاجة تحت",
+   "text_for_women": "حاجة فوق وحاجة تحت"
+  },
+  {
+   "screen": "Today",
+   "text_for_men": "محتاجين قطعة كمان",
+   "text_for_women": "محتاجين قطعة كمان"
+  },
+  {
+   "screen": "Today",
+   "text_for_men": "عشان نعمل طقم، صوّر {…}.",
+   "text_for_women": "عشان نعمل طقم، صوّري {…}."
+  },
+  {
+   "screen": "Today",
+   "text_for_men": "صوّر قطعة",
+   "text_for_women": "صوّري قطعة"
+  },
+  {
+   "screen": "Today",
+   "text_for_men": "جرّب بهدوم جاهزة",
+   "text_for_women": "جرّبي بهدوم جاهزة"
+  },
+  {
+   "screen": "Today",
+   "text_for_men": "اعرض كل الأطقم",
+   "text_for_women": "اعرضي كل الأطقم"
+  },
+  {
+   "screen": "Today",
+   "text_for_men": "أطقم بـ",
+   "text_for_women": "أطقم بـ"
+  },
+  {
+   "screen": "Today",
+   "text_for_men": "اللي ضفتها",
+   "text_for_women": "اللي ضفتيها"
+  },
+  {
+   "screen": "Today",
+   "text_for_men": "ضيف قطع بألوان هادية زي الأبيض أو الكحلي، هتطلع أطقم أحلى.",
+   "text_for_women": "ضيفي قطع بألوان هادية زي الأبيض أو الكحلي، هتطلع أطقم أحلى."
+  },
+  {
+   "screen": "Today",
+   "text_for_men": "خطط لبسك الأسبوع ده",
+   "text_for_women": "خططي لبسك الأسبوع ده"
+  },
+  {
+   "screen": "Wardrobe progress",
+   "text_for_men": "فوق",
+   "text_for_women": "فوق"
+  },
+  {
+   "screen": "Wardrobe progress",
+   "text_for_men": "تحت",
+   "text_for_women": "تحت"
+  },
+  {
+   "screen": "Wardrobe progress",
+   "text_for_men": "جزمة",
+   "text_for_women": "جزمة"
+  },
+  {
+   "screen": "Wardrobe progress",
+   "text_for_men": "طرحة",
+   "text_for_women": "طرحة"
+  },
+  {
+   "screen": "Wardrobe progress",
+   "text_for_men": "دولابك بيكمل",
+   "text_for_women": "دولابك بيكمل"
+  },
+  {
+   "screen": "Wardrobe progress",
+   "text_for_men": "{…} من {…}",
+   "text_for_women": "{…} من {…}"
+  },
+  {
+   "screen": "Shopping suggestions",
+   "text_for_men": "تكمّل طقم من أطقمك",
+   "text_for_women": "تكمّل طقم من أطقمك"
+  },
+  {
+   "screen": "Shopping suggestions",
+   "text_for_men": "تكمّل طقمين من أطقمك",
+   "text_for_women": "تكمّل طقمين من أطقمك"
+  },
+  {
+   "screen": "Shopping suggestions",
+   "text_for_men": "تكمّل {…} أطقم من أطقمك",
+   "text_for_women": "تكمّل {…} أطقم من أطقمك"
+  },
+  {
+   "screen": "Shopping suggestions",
+   "text_for_men": "تكمّل {…} طقم من أطقمك",
+   "text_for_women": "تكمّل {…} طقم من أطقمك"
+  },
+  {
+   "screen": "Shopping suggestions",
+   "text_for_men": "هتعملك طقم جديد مع هدومك",
+   "text_for_women": "هتعملك طقم جديد مع هدومك"
+  },
+  {
+   "screen": "Shopping suggestions",
+   "text_for_men": "هتعملك طقمين جداد مع هدومك",
+   "text_for_women": "هتعملك طقمين جداد مع هدومك"
+  },
+  {
+   "screen": "Shopping suggestions",
+   "text_for_men": "هتعملك {…} أطقم جديدة مع هدومك",
+   "text_for_women": "هتعملك {…} أطقم جديدة مع هدومك"
+  },
+  {
+   "screen": "Shopping suggestions",
+   "text_for_men": "هتعملك {…} طقم جديد مع هدومك",
+   "text_for_women": "هتعملك {…} طقم جديد مع هدومك"
+  },
+  {
+   "screen": "Shopping suggestions",
+   "text_for_men": "كمّل دولابك",
+   "text_for_women": "كمّل دولابك"
+  },
+  {
+   "screen": "Shopping suggestions",
+   "text_for_men": "قطعة أساسية تمشي مع حاجات كتير",
+   "text_for_women": "قطعة أساسية تمشي مع حاجات كتير"
+  },
+  {
+   "screen": "My wardrobe",
+   "text_for_men": "دولابي",
+   "text_for_women": "دولابي"
+  },
+  {
+   "screen": "My wardrobe",
+   "text_for_men": "{…} قطعة",
+   "text_for_women": "{…} قطعة"
+  },
+  {
+   "screen": "My wardrobe",
+   "text_for_men": "الكل",
+   "text_for_women": "الكل"
+  },
+  {
+   "screen": "My wardrobe",
+   "text_for_men": "مفيش قطعة بالكلام ده. جرّب لون أو نوع تاني.",
+   "text_for_women": "مفيش قطعة بالكلام ده. جرّبي لون أو نوع تاني."
+  },
+  {
+   "screen": "My wardrobe",
+   "text_for_men": "دوّر: لون أو نوع، مثلاً {…}",
+   "text_for_women": "دوّري: لون أو نوع، مثلاً {…}"
+  },
+  {
+   "screen": "My wardrobe",
+   "text_for_men": "دوّر في دولابك",
+   "text_for_women": "دوّري في دولابك"
+  },
+  {
+   "screen": "My wardrobe",
+   "text_for_men": "طرحة سودا",
+   "text_for_women": "طرحة سودا"
+  },
+  {
+   "screen": "My wardrobe",
+   "text_for_men": "قميص أبيض",
+   "text_for_women": "قميص أبيض"
+  },
+  {
+   "screen": "My wardrobe",
+   "text_for_men": "جيبة بنطلون جينز",
+   "text_for_women": "جيبة بنطلون جينز"
+  },
+  {
+   "screen": "My wardrobe",
+   "text_for_men": "حذاء كوتشي",
+   "text_for_women": "حذاء كوتشي"
+  },
+  {
+   "screen": "Saved outfits",
+   "text_for_men": "اعرض الطقم ده",
+   "text_for_women": "اعرضي الطقم ده"
+  },
+  {
+   "screen": "Saved outfits",
+   "text_for_men": "قطعة",
+   "text_for_women": "قطعة"
+  },
+  {
+   "screen": "Saved outfits",
+   "text_for_men": "قطع",
+   "text_for_women": "قطع"
+  },
+  {
+   "screen": "Saved outfits",
+   "text_for_men": "شيل من المحفوظ",
+   "text_for_women": "شيلي من المحفوظ"
+  },
+  {
+   "screen": "Saved outfits",
+   "text_for_men": "المحفوظ",
+   "text_for_women": "المحفوظ"
+  },
+  {
+   "screen": "Saved outfits",
+   "text_for_men": "لسه ما حفظتش أطقم",
+   "text_for_women": "لسه ما حفظتيش أطقم"
+  },
+  {
+   "screen": "Saved outfits",
+   "text_for_men": "دوس على علامة الحفظ جنب أي طقم يعجبك، وهتلاقيه هنا.",
+   "text_for_women": "دوسي على علامة الحفظ جنب أي طقم يعجبك، وهتلاقيه هنا."
+  },
+  {
+   "screen": "Saved outfits",
+   "text_for_men": "للشغل",
+   "text_for_women": "للشغل"
+  },
+  {
+   "screen": "Saved outfits",
+   "text_for_men": "للخروجة",
+   "text_for_women": "للخروجة"
+  },
+  {
+   "screen": "Saved outfits",
+   "text_for_men": "للمناسبة",
+   "text_for_women": "للمناسبة"
+  },
+  {
+   "screen": "Saved outfits",
+   "text_for_men": "للبيت",
+   "text_for_women": "للبيت"
+  },
+  {
+   "screen": "Saved outfits",
+   "text_for_men": "محفوظ",
+   "text_for_women": "محفوظ"
+  },
+  {
+   "screen": "Saved outfits",
+   "text_for_men": "طقم محفوظ",
+   "text_for_women": "طقم محفوظ"
+  },
+  {
+   "screen": "Saved outfits, history",
+   "text_for_men": "لبسته الأسبوع ده",
+   "text_for_women": "لبستيه الأسبوع ده"
+  },
+  {
+   "screen": "Saved outfits, history",
+   "text_for_men": "لبسته النهارده",
+   "text_for_women": "لبستيه النهارده"
+  },
+  {
+   "screen": "Saved outfits, history",
+   "text_for_men": "لبسته يوم",
+   "text_for_women": "لبستيه يوم"
+  },
+  {
+   "screen": "Bottom bar",
+   "text_for_men": "ضيف قطعة",
+   "text_for_women": "ضيفي قطعة"
+  },
+  {
+   "screen": "Bottom bar",
+   "text_for_men": "النهارده",
+   "text_for_women": "النهارده"
+  },
+  {
+   "screen": "Bottom bar",
+   "text_for_men": "دولابي",
+   "text_for_women": "دولابي"
+  },
+  {
+   "screen": "Bottom bar",
+   "text_for_men": "المحفوظ",
+   "text_for_women": "المحفوظ"
+  },
+  {
+   "screen": "Welcome",
+   "text_for_men": "هدومك في صور، وكل يوم طقم جاهز يناسب مشوارك والجو.",
+   "text_for_women": "هدومك في صور، وكل يوم طقم جاهز يناسب مشوارك والجو."
+  },
+  {
+   "screen": "Welcome",
+   "text_for_men": "هدومك حريمي ولا رجالي؟",
+   "text_for_women": "هدومك حريمي ولا رجالي؟"
+  },
+  {
+   "screen": "Welcome",
+   "text_for_men": "حريمي",
+   "text_for_women": "حريمي"
+  },
+  {
+   "screen": "Welcome",
+   "text_for_men": "رجالي",
+   "text_for_women": "رجالي"
+  },
+  {
+   "screen": "Welcome",
+   "text_for_men": "البس ايه",
+   "text_for_women": "البس ايه"
+  },
+  {
+   "screen": "Panels",
+   "text_for_men": "قفل",
+   "text_for_women": "قفل"
+  },
+  {
+   "screen": "Add a piece",
+   "text_for_men": "صوّر",
+   "text_for_women": "صوّري"
+  },
+  {
+   "screen": "Add a piece",
+   "text_for_men": "اختار من الصور",
+   "text_for_women": "اختاري من الصور"
+  },
+  {
+   "screen": "Add a piece",
+   "text_for_men": "من الصور",
+   "text_for_women": "من الصور"
+  },
+  {
+   "screen": "Add a piece",
+   "text_for_men": "ضيف قطعة",
+   "text_for_women": "ضيفي قطعة"
+  },
+  {
+   "screen": "Add a piece",
+   "text_for_men": "تضيف قطعة كمان؟",
+   "text_for_women": "تضيفي قطعة كمان؟"
+  },
+  {
+   "screen": "Add a piece",
+   "text_for_men": "حط القطعة على سرير أو حيطة لونها سادة، وصوّرها من قريب.",
+   "text_for_women": "حطي القطعة على سرير أو حيطة لونها سادة، وصوّريها من قريب."
+  },
+  {
+   "screen": "Add a piece",
+   "text_for_men": "خلاص كده",
+   "text_for_women": "خلاص كده"
+  },
+  {
+   "screen": "Add a piece",
+   "text_for_men": "ضفتها بالغلط؟ شيلها",
+   "text_for_women": "ضفتيها بالغلط؟ شيلها"
+  },
+  {
+   "screen": "Add a piece",
+   "text_for_men": "صورة القطعة",
+   "text_for_women": "صورة القطعة"
+  },
+  {
+   "screen": "Add a piece",
+   "text_for_men": "لونها",
+   "text_for_women": "لونها"
+  },
+  {
+   "screen": "Add a piece",
+   "text_for_men": "مش ده اللون؟ دوس على القطعة في الصورة،",
+   "text_for_women": "مش ده اللون؟ دوسي على القطعة في الصورة،"
+  },
+  {
+   "screen": "Add a piece",
+   "text_for_men": "أو اختار اللون",
+   "text_for_women": "أو اختاري اللون"
+  },
+  {
+   "screen": "Add a piece",
+   "text_for_men": "دي إيه؟",
+   "text_for_women": "دي إيه؟"
+  },
+  {
+   "screen": "Add a piece",
+   "text_for_men": "إكسسوارات",
+   "text_for_women": "إكسسوارات"
+  },
+  {
+   "screen": "Add a piece",
+   "text_for_men": "شلنا الخلفية عشان القطعة تبان أوضح.",
+   "text_for_women": "شلنا الخلفية عشان القطعة تبان أوضح."
+  },
+  {
+   "screen": "Add a piece",
+   "text_for_men": "الصورة بخلفيتها.",
+   "text_for_women": "الصورة بخلفيتها."
+  },
+  {
+   "screen": "Add a piece",
+   "text_for_men": "رجّع الخلفية",
+   "text_for_women": "رجّعي الخلفية"
+  },
+  {
+   "screen": "Add a piece",
+   "text_for_men": "شيل الخلفية",
+   "text_for_women": "شيلي الخلفية"
+  },
+  {
+   "screen": "Add a piece",
+   "text_for_men": "الصورة دي مش راضية تفتح، جرّب واحدة تانية",
+   "text_for_women": "الصورة دي مش راضية تفتح، جرّبي واحدة تانية"
+  },
+  {
+   "screen": "Swap a piece",
+   "text_for_men": "اتبدّلت:",
+   "text_for_women": "اتبدّلت:"
+  },
+  {
+   "screen": "Share an outfit",
+   "text_for_men": "بنجهّز الصورة...",
+   "text_for_women": "بنجهّز الصورة..."
+  },
+  {
+   "screen": "Share an outfit",
+   "text_for_men": "إيه رأيكم في طقمي؟",
+   "text_for_women": "إيه رأيكم في طقمي؟"
+  },
+  {
+   "screen": "Share an outfit",
+   "text_for_men": "مش قادرين نعمل الصورة دلوقتي",
+   "text_for_women": "مش قادرين نعمل الصورة دلوقتي"
+  },
+  {
+   "screen": "Share an outfit",
+   "text_for_men": "إيه رأيكم في طقمي النهارده؟",
+   "text_for_women": "إيه رأيكم في طقمي النهارده؟"
+  },
+  {
+   "screen": "Share an outfit",
+   "text_for_men": "الصورة اتحفظت في التنزيلات، ابعتها لصحابك",
+   "text_for_women": "الصورة اتحفظت في التنزيلات، ابعتيها لصحابك"
+  },
+  {
+   "screen": "Page of a piece",
+   "text_for_men": "لسه ما لبستهاش",
+   "text_for_women": "لسه ما لبستيهاش"
+  },
+  {
+   "screen": "Page of a piece",
+   "text_for_men": "النهارده",
+   "text_for_women": "النهارده"
+  },
+  {
+   "screen": "Page of a piece",
+   "text_for_men": "امبارح",
+   "text_for_women": "امبارح"
+  },
+  {
+   "screen": "Page of a piece",
+   "text_for_men": "من {…} {…}",
+   "text_for_women": "من {…} {…}"
+  },
+  {
+   "screen": "Page of a piece",
+   "text_for_men": "أيام",
+   "text_for_women": "أيام"
+  },
+  {
+   "screen": "Page of a piece",
+   "text_for_men": "يوم",
+   "text_for_women": "يوم"
+  },
+  {
+   "screen": "Page of a piece",
+   "text_for_men": "لبستها {…}{…}",
+   "text_for_women": "لبستيها {…}{…}"
+  },
+  {
+   "screen": "Page of a piece",
+   "text_for_men": "مرة",
+   "text_for_women": "مرة"
+  },
+  {
+   "screen": "Page of a piece",
+   "text_for_men": "مرتين",
+   "text_for_women": "مرتين"
+  },
+  {
+   "screen": "Page of a piece",
+   "text_for_men": "مرات",
+   "text_for_women": "مرات"
+  },
+  {
+   "screen": "Page of a piece",
+   "text_for_men": "· آخر مرة",
+   "text_for_women": "· آخر مرة"
+  },
+  {
+   "screen": "Page of a piece",
+   "text_for_men": "يلبس مع إيه؟",
+   "text_for_women": "يلبس مع إيه؟"
+  },
+  {
+   "screen": "Page of a piece",
+   "text_for_men": "في حاجة غلط؟",
+   "text_for_women": "في حاجة غلط؟"
+  },
+  {
+   "screen": "Page of a piece",
+   "text_for_men": "غيّر النوع أو اللون بلمسة.",
+   "text_for_women": "غيّري النوع أو اللون بلمسة."
+  },
+  {
+   "screen": "Page of a piece",
+   "text_for_men": "غيّر اللون",
+   "text_for_women": "غيّري اللون"
+  },
+  {
+   "screen": "Page of a piece",
+   "text_for_men": "شيل من الدولاب",
+   "text_for_women": "شيلي من الدولاب"
+  },
+  {
+   "screen": "Page of a piece",
+   "text_for_men": "بدّلها بحاجة تانية في الطقم",
+   "text_for_women": "بدّليها بحاجة تانية في الطقم"
+  },
+  {
+   "screen": "Page of a piece",
+   "text_for_men": "ضيف قطع تانية، ونقولك تلبسها مع إيه.",
+   "text_for_women": "ضيفي قطع تانية، ونقولك تلبسيها مع إيه."
+  },
+  {
+   "screen": "Shopping page",
+   "text_for_men": "القطعة اللي تكمّل دولابك",
+   "text_for_women": "القطعة اللي تكمّل دولابك"
+  },
+  {
+   "screen": "Shopping page",
+   "text_for_men": "اختار المحل",
+   "text_for_women": "اختاري المحل"
+  },
+  {
+   "screen": "Shopping page",
+   "text_for_men": "دوس على اسم المحل، هيفتحلك صفحة فيها {…} بس.",
+   "text_for_women": "دوسي على اسم المحل، هيفتحلك صفحة فيها {…} بس."
+  },
+  {
+   "screen": "Shopping page",
+   "text_for_men": "دوس على \"ترتيب حسب\" واختار السعر من الأقل، عشان تشوف الأرخص الأول.",
+   "text_for_women": "دوسي على \"ترتيب حسب\" واختاري السعر من الأقل، عشان تشوفي الأرخص الأول."
+  },
+  {
+   "screen": "Shopping page",
+   "text_for_men": "{…}، ودوس زرار الإضافة للسلة.",
+   "text_for_women": "{…}، ودوسي زرار الإضافة للسلة."
+  },
+  {
+   "screen": "Shopping page",
+   "text_for_men": "لما توصلك، صوّرها هنا عشان تدخل في الأطقم.",
+   "text_for_women": "لما توصلك، صوّريها هنا عشان تدخل في الأطقم."
+  },
+  {
+   "screen": "Shopping page",
+   "text_for_men": "اشتريتها؟ صوّرها",
+   "text_for_women": "اشتريتيها؟ صوّريها"
+  },
+  {
+   "screen": "Shopping page",
+   "text_for_men": "{…}، والأسعار بتتغير كل يوم.",
+   "text_for_women": "{…}، والأسعار بتتغير كل يوم."
+  },
+  {
+   "screen": "Shopping page",
+   "text_for_men": "السعر بيبان تحت كل قطعة في المحل.",
+   "text_for_women": "السعر بيبان تحت كل قطعة في المحل."
+  },
+  {
+   "screen": "Shopping page",
+   "text_for_men": "اختار القطعة اللي عجبتك",
+   "text_for_women": "اختاري القطعة اللي عجبتك"
+  },
+  {
+   "screen": "Shopping page",
+   "text_for_men": "اختار القطعة والمقاس",
+   "text_for_women": "اختاري القطعة والمقاس"
+  },
+  {
+   "screen": "Weather",
+   "text_for_men": "الجو حر: هدوم خفيفة ومن غير جاكيت",
+   "text_for_women": "الجو حر: هدوم خفيفة ومن غير جاكيت"
+  },
+  {
+   "screen": "Weather",
+   "text_for_men": "الجو معتدل: لبس عادي",
+   "text_for_women": "الجو معتدل: لبس عادي"
+  },
+  {
+   "screen": "Weather",
+   "text_for_men": "الجو برد: نضيف جاكيت للطقم",
+   "text_for_women": "الجو برد: نضيف جاكيت للطقم"
+  },
+  {
+   "screen": "Weather",
+   "text_for_men": "الجو النهارده عامل إزاي؟",
+   "text_for_women": "الجو النهارده عامل إزاي؟"
+  },
+  {
+   "screen": "Weather",
+   "text_for_men": "في {…} النهارده {…}°. تقدر تغيّره لو حاسس بحاجة تانية.",
+   "text_for_women": "في {…} النهارده {…}°. تقدري تغيّريه لو حاسة بحاجة تانية."
+  },
+  {
+   "screen": "Weather",
+   "text_for_men": "اختار، ونطلعلك الطقم المناسب.",
+   "text_for_women": "اختاري، ونطلعلك الطقم المناسب."
+  },
+  {
+   "screen": "Weather",
+   "text_for_men": "غيّر مدينتك",
+   "text_for_women": "غيّري مدينتك"
+  },
+  {
+   "screen": "Weather",
+   "text_for_men": "اختار مدينتك عشان نعرف الجو لوحدنا",
+   "text_for_women": "اختاري مدينتك عشان نعرف الجو لوحدنا"
+  },
+  {
+   "screen": "Delete a piece",
+   "text_for_men": "متأكد إنك عايز تشيلها؟",
+   "text_for_women": "متأكدة إنك عايزة تشيليها؟"
+  },
+  {
+   "screen": "Delete a piece",
+   "text_for_men": "القطعة هتتشال من دولابك في التطبيق بس.",
+   "text_for_women": "القطعة هتتشال من دولابك في التطبيق بس."
+  },
+  {
+   "screen": "Delete a piece",
+   "text_for_men": "لأ، سيبها",
+   "text_for_women": "لأ، سيبها"
+  },
+  {
+   "screen": "Delete a piece",
+   "text_for_men": "أيوه، شيلها",
+   "text_for_women": "أيوه، شيلها"
+  },
+  {
+   "screen": "Settings",
+   "text_for_men": "الإعدادات",
+   "text_for_women": "الإعدادات"
+  },
+  {
+   "screen": "Settings",
+   "text_for_men": "نوع الهدوم",
+   "text_for_women": "نوع الهدوم"
+  },
+  {
+   "screen": "Settings",
+   "text_for_men": "حريمي",
+   "text_for_women": "حريمي"
+  },
+  {
+   "screen": "Settings",
+   "text_for_men": "رجالي",
+   "text_for_women": "رجالي"
+  },
+  {
+   "screen": "Settings",
+   "text_for_men": "صور هدومك متخزنة على موبايلك بس · نسخة {…}",
+   "text_for_women": "صور هدومك متخزنة على موبايلك بس · نسخة {…}"
+  },
+  {
+   "screen": "Settings",
+   "text_for_men": "حجم الكلام",
+   "text_for_women": "حجم الكلام"
+  },
+  {
+   "screen": "Settings",
+   "text_for_men": "عادي",
+   "text_for_women": "عادي"
+  },
+  {
+   "screen": "Settings",
+   "text_for_men": "كبير",
+   "text_for_women": "كبير"
+  },
+  {
+   "screen": "Settings",
+   "text_for_men": "مدينتك (عشان نعرف الجو)",
+   "text_for_women": "مدينتك (عشان نعرف الجو)"
+  },
+  {
+   "screen": "Settings",
+   "text_for_men": "شيل الهدوم التجريبية",
+   "text_for_women": "شيلي الهدوم التجريبية"
+  },
+  {
+   "screen": "Sample clothes",
+   "text_for_men": "دي هدوم تجريبية، جرّب براحتك",
+   "text_for_women": "دي هدوم تجريبية، جرّبي براحتك"
+  },
+  {
+   "screen": "Short messages",
+   "text_for_men": "اتشالت الهدوم التجريبية",
+   "text_for_women": "اتشالت الهدوم التجريبية"
+  },
+  {
+   "screen": "Short messages",
+   "text_for_men": "اتضافت في دولابك",
+   "text_for_women": "اتضافت في دولابك"
+  },
+  {
+   "screen": "Short messages",
+   "text_for_men": "اتغيّر الطقم على الجو:",
+   "text_for_women": "اتغيّر الطقم على الجو:"
+  },
+  {
+   "screen": "Short messages",
+   "text_for_men": "اتشالت",
+   "text_for_women": "اتشالت"
+  },
+  {
+   "screen": "Short messages",
+   "text_for_men": "اختار طقم تاني ل",
+   "text_for_women": "اختاري طقم تاني ل"
+  },
+  {
+   "screen": "Short messages",
+   "text_for_men": "بالهنا! مش هنكرره عليك الأيام الجاية",
+   "text_for_women": "بالهنا! مش هنكرره عليكي الأيام الجاية"
+  },
+  {
+   "screen": "Short messages",
+   "text_for_men": "بالهنا!",
+   "text_for_women": "بالهنا!"
+  },
+  {
+   "screen": "Short messages",
+   "text_for_men": "اتخطط ل",
+   "text_for_women": "اتخطط ل"
+  },
+  {
+   "screen": "Short messages",
+   "text_for_men": "، هتلاقيه مستنيك الصبح",
+   "text_for_women": "، هتلاقيه مستنيكي الصبح"
+  },
+  {
+   "screen": "Short messages",
+   "text_for_men": "اتحفظ، هتلاقيه في المحفوظ",
+   "text_for_women": "اتحفظ، هتلاقيه في المحفوظ"
+  },
+  {
+   "screen": "Short messages",
+   "text_for_men": "اتشال من المحفوظ",
+   "text_for_women": "اتشال من المحفوظ"
+  },
+  {
+   "screen": "Short messages",
+   "text_for_men": "ده الطقم، تقدر تلبسه النهارده",
+   "text_for_women": "ده الطقم، تقدري تلبسيه النهارده"
+  },
+  {
+   "screen": "Short messages",
+   "text_for_men": "اتعدّلت",
+   "text_for_women": "اتعدّلت"
+  },
+  {
+   "screen": "Short messages",
+   "text_for_men": "اتعدّل اللون",
+   "text_for_women": "اتعدّل اللون"
+  }
+ ]
+}
